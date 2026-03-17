@@ -1,0 +1,16 @@
+﻿# prov
+
+| Etikett  | Värde |
+| ------------- | ------------- |
+|Alt. Etikett   |   |
+|Broader term | (arkeologisk rumslig entitet)  |
+|CIDOC-CRM/CRMarchaeo motsvarighet|E19 Physical object|
+|CloseMatch URI||
+|Definition||
+|ExactMatch URI||
+|Hierarkisk nivå|1|
+|Kommentar||
+|Label (en)|sample|
+|Referens||
+|Related concepts||
+
