@@ -1,0 +1,16 @@
+﻿# arkeologisk rumslig entitet
+
+| Etikett  | Värde |
+| ------------- | ------------- |
+|Alt. Etikett   |   |
+|Broader term |  |
+|CIDOC-CRM/CRMarchaeo motsvarighet||
+|CloseMatch URI||
+|Definition|Obs. Inte en term utan en skos:collection?|
+|ExactMatch URI||
+|Hierarkisk nivå|0
+|Kommentar||
+|Label (en)||
+|Referens||
+|Related concepts||
+

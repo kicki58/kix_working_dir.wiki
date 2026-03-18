@@ -1,0 +1,16 @@
+﻿# fyllning
+
+| Etikett  | Värde |
+| ------------- | ------------- |
+|Alt. Etikett   |   |
+|Broader term | stratigrafisk enhet |
+|CIDOC-CRM/CRMarchaeo motsvarighet|A2 Stratigraphic Volume unit|
+|CloseMatch URI||
+|Definition|Fyllning utgör en ansamling av material, som alltid hör ihop med en nedgrävning eller en konstruktion. |
+|ExactMatch URI||
+|Hierarkisk nivå|2
+|Kommentar||
+|Label (en)|fill|
+|Referens||
+|Related concepts||
+

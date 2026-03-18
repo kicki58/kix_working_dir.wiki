@@ -1,0 +1,16 @@
+﻿# stratigrafisk enhet
+
+| Etikett  | Värde |
+| ------------- | ------------- |
+|Alt. Etikett   |   |
+|Broader term | (arkeologisk rumslig entitet) |
+|CIDOC-CRM/CRMarchaeo motsvarighet||
+|CloseMatch URI||
+|Definition|Den minsta delbara enheten (kontexten) vid arkeologisk dokumentation. |
+|ExactMatch URI||
+|Hierarkisk nivå|1
+|Kommentar|Delas upp i: lager, nedgrävning, fyllning och konstruktion.|
+|Label (en)||
+|Referens||
+|Related concepts||
+

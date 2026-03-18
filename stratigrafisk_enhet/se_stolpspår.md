@@ -1,0 +1,16 @@
+﻿# stolpspår
+
+| Etikett  | Värde |
+| ------------- | ------------- |
+|Alt. Etikett   |   |
+|Broader term | konstruktion |
+|CIDOC-CRM/CRMarchaeo motsvarighet||
+|CloseMatch URI||
+|Definition|Det organiska material som återstår av den stolpkonstruktion som en gång funnits. Kan ofta observeras som en mörkare jordfyllning.|
+|ExactMatch URI||
+|Hierarkisk nivå|3
+|Kommentar||
+|Label (en)||
+|Referens||
+|Related concepts||
+

@@ -1,0 +1,16 @@
+﻿# provschakt
+
+| Etikett  | Värde |
+| ------------- | ------------- |
+|Alt. Etikett   |   |
+|Broader term | schakt |
+|CIDOC-CRM/CRMarchaeo motsvarighet||
+|CloseMatch URI||
+|Definition||
+|ExactMatch URI||
+|Hierarkisk nivå|3
+|Kommentar||
+|Label (en)|sondage trench|
+|Referens||
+|Related concepts||
+
