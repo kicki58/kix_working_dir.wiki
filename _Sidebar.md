@@ -1,0 +1,2 @@
+Arkeologiskt objekt
+Naturligt objekt
