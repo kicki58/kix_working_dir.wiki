@@ -1,142 +1,140 @@
-[arkeologiskt objekt](https://github.com/kicki58/kix_working_dir/wiki/arkeologiskt_objekt/arkeologiskt_objekt)<br>
-&emsp; [aktivitetsyta](https://github.com/kicki58/kix_working_dir/wiki/arkeologiskt_objekt/aktivitetsyta)<br>
-&emsp; [avfallsbinge](https://github.com/kicki58/kix_working_dir/wiki/arkeologiskt_objekt/avfallsbinge)<br>
-&emsp; [avfallshög](https://github.com/kicki58/kix_working_dir/wiki/arkeologiskt_objekt/avfallshög)<br>
-&emsp;&emsp; [kökkenmödding](https://github.com/kicki58/kix_working_dir/wiki/arkeologiskt_objekt/kökkenmödding)<br>
-&emsp; [bengömma](https://github.com/kicki58/kix_working_dir/wiki/arkeologiskt_objekt/bengömma)<br>
-> 
-***
-[brunn](https://github.com/kicki58/kix_working_dir/wiki/arkeologiskt_objekt/brunn)<br>
->[byggnad](https://github.com/kicki58/kix_working_dir/wiki/arkeologiskt_objekt/byggnad)<br>
->>[grophus](https://github.com/kicki58/kix_working_dir/wiki/arkeologiskt_objekt/grophus)<br>
->>[hydda](https://github.com/kicki58/kix_working_dir/wiki/arkeologiskt_objekt/hydda)<br>
->>[stenhus](https://github.com/kicki58/kix_working_dir/wiki/arkeologiskt_objekt/stenhus)<br>
->>[stolpbod](https://github.com/kicki58/kix_working_dir/wiki/arkeologiskt_objekt/stolpbod)<br>
->>[syllgrundshus](https://github.com/kicki58/kix_working_dir/wiki/arkeologiskt_objekt/syllgrundshus)<br>
->>[takbyggnad](https://github.com/kicki58/kix_working_dir/wiki/arkeologiskt_objekt/takbyggnad)<br>
->>[vindskydd](https://github.com/kicki58/kix_working_dir/wiki/arkeologiskt_objekt/vindskydd)<br>
->>[källare](https://github.com/kicki58/kix_working_dir/wiki/arkeologiskt_objekt/källare)<br>
->>>[jordkällare](https://github.com/kicki58/kix_working_dir/wiki/arkeologiskt_objekt/jordkällare)<br>
->>[stolphus](https://github.com/kicki58/kix_working_dir/wiki/arkeologiskt_objekt/stolphus)<br>
->>>[enskeppigt stolphus](https://github.com/kicki58/kix_working_dir/wiki/arkeologiskt_objekt/enskeppigt_stolphus)<br>
->>>[fyrstolphus](https://github.com/kicki58/kix_working_dir/wiki/arkeologiskt_objekt/fyrstolphus)<br>
->>>[treskeppigt stolphus](https://github.com/kicki58/kix_working_dir/wiki/arkeologiskt_objekt/treskeppigt_stolphus)<br>
->>>[tvåskeppigt stolphus](https://github.com/kicki58/kix_working_dir/wiki/arkeologiskt_objekt/tvåskeppigt_stolphus)<br>
->[dike](https://github.com/kicki58/kix_working_dir/wiki/arkeologiskt_objekt/dike)<br>
->>[dräneringsdike](https://github.com/kicki58/kix_working_dir/wiki/arkeologiskt_objekt/dräneringsdike)<br>
->>[försvarsdike](https://github.com/kicki58/kix_working_dir/wiki/arkeologiskt_objekt/försvarsdike)<br>
->>[gränsdike](https://github.com/kicki58/kix_working_dir/wiki/arkeologiskt_objekt/gränsdike)<br>
->[dikessystem](https://github.com/kicki58/kix_working_dir/wiki/arkeologiskt_objekt/dikessystem)<br>
->[fossil åker](https://github.com/kicki58/kix_working_dir/wiki/arkeologiskt_objekt/fossil_åker)<br>
->>[bassängformad åker](https://github.com/kicki58/kix_working_dir/wiki/arkeologiskt_objekt/bassängformad_åker)<br>
->>[parcellindelad åker](https://github.com/kicki58/kix_working_dir/wiki/arkeologiskt_objekt/parcellindelad_åker)<br>
->[fyndkoncentration](https://github.com/kicki58/kix_working_dir/wiki/arkeologiskt_objekt/fyndkoncentration)<br>
->[fångstanläggning](https://github.com/kicki58/kix_working_dir/wiki/arkeologiskt_objekt/fångstanläggning)<br>
->>[fångstgrop](https://github.com/kicki58/kix_working_dir/wiki/arkeologiskt_objekt/fångstgrop)<br>
->>[fångstgropssystem](https://github.com/kicki58/kix_working_dir/wiki/arkeologiskt_objekt/fångstgropssystem)<br>
->>[fångstgård](https://github.com/kicki58/kix_working_dir/wiki/arkeologiskt_objekt/fångstgård)<br>
->[färdväg](https://github.com/kicki58/kix_working_dir/wiki/arkeologiskt_objekt/färdväg)<br>
->>[fägata](https://github.com/kicki58/kix_working_dir/wiki/arkeologiskt_objekt/fägata)<br>
->>[gata](https://github.com/kicki58/kix_working_dir/wiki/arkeologiskt_objekt/gata)<br>
->[gravläggning](https://github.com/kicki58/kix_working_dir/wiki/arkeologiskt_objekt/gravläggning)<br>
->>[skelettgravläggning](https://github.com/kicki58/kix_working_dir/wiki/arkeologiskt_objekt/skelettgravläggning)<br>
->>>[bengrop](https://github.com/kicki58/kix_working_dir/wiki/arkeologiskt_objekt/bengrop)<br>
->>>[inhumation](https://github.com/kicki58/kix_working_dir/wiki/arkeologiskt_objekt/inhumation)<br>
->>[kremationsgravläggning](https://github.com/kicki58/kix_working_dir/wiki/arkeologiskt_objekt/kremationsgravläggning)<br>
->>>[brandgrop](https://github.com/kicki58/kix_working_dir/wiki/arkeologiskt_objekt/brandgrop)<br>
->>>[urnegrav](https://github.com/kicki58/kix_working_dir/wiki/arkeologiskt_objekt/urnegrav)<br>
->[gravmonument](https://github.com/kicki58/kix_working_dir/wiki/arkeologiskt_objekt/gravmonument)<br>
->[grop](https://github.com/kicki58/kix_working_dir/wiki/arkeologiskt_objekt/grop)<br>
->>[kokgrop](https://github.com/kicki58/kix_working_dir/wiki/arkeologiskt_objekt/kokgrop)<br>
->>[urnebrandgrop](https://github.com/kicki58/kix_working_dir/wiki/arkeologiskt_objekt/urnebrandgrop)<br>
->>[avfallsgrop](https://github.com/kicki58/kix_working_dir/wiki/arkeologiskt_objekt/avfallsgrop)<br>
->>[förvaringsgrop](https://github.com/kicki58/kix_working_dir/wiki/arkeologiskt_objekt/förvaringsgrop)<br>
->>[gjutgrop](https://github.com/kicki58/kix_working_dir/wiki/arkeologiskt_objekt/gjutgrop)<br>
->>[täktgrop](https://github.com/kicki58/kix_working_dir/wiki/arkeologiskt_objekt/täktgrop)<br>
->>>[grustäktsgrop](https://github.com/kicki58/kix_working_dir/wiki/arkeologiskt_objekt/grustäktsgrop)<br>
->>>[lertäktsgrop](https://github.com/kicki58/kix_working_dir/wiki/arkeologiskt_objekt/lertäktsgrop)<br>
->>[kadavergrop](https://github.com/kicki58/kix_working_dir/wiki/arkeologiskt_objekt/kadavergrop)<br>
->>[urnegrop](https://github.com/kicki58/kix_working_dir/wiki/arkeologiskt_objekt/urnegrop)<br>
->[gropsystem](https://github.com/kicki58/kix_working_dir/wiki/arkeologiskt_objekt/gropsystem)<br>
->[gruva](https://github.com/kicki58/kix_working_dir/wiki/arkeologiskt_objekt/gruva)<br>
->[gränsmärke](https://github.com/kicki58/kix_working_dir/wiki/arkeologiskt_objekt/gränsmärke)<br>
->>[femstenarör](https://github.com/kicki58/kix_working_dir/wiki/arkeologiskt_objekt/femstenarör)<br>
->>[gränsröse](https://github.com/kicki58/kix_working_dir/wiki/arkeologiskt_objekt/gränsröse)<br>
->>[gränssten](https://github.com/kicki58/kix_working_dir/wiki/arkeologiskt_objekt/gränssten)<br>
->[gårdsplan](https://github.com/kicki58/kix_working_dir/wiki/arkeologiskt_objekt/gårdsplan)<br>
->[hjulspår](https://github.com/kicki58/kix_working_dir/wiki/arkeologiskt_objekt/hjulspår)<br>
->[hägnad](https://github.com/kicki58/kix_working_dir/wiki/arkeologiskt_objekt/hägnad)<br>
->>[gärdsgård](https://github.com/kicki58/kix_working_dir/wiki/arkeologiskt_objekt/gärdsgård)<br>
->>[staket](https://github.com/kicki58/kix_working_dir/wiki/arkeologiskt_objekt/staket)<br>
->>[stolprad](https://github.com/kicki58/kix_working_dir/wiki/arkeologiskt_objekt/stolprad)<br>
->>[gropavall](https://github.com/kicki58/kix_working_dir/wiki/arkeologiskt_objekt/gropavall)<br>
->[hägnadssystem](https://github.com/kicki58/kix_working_dir/wiki/arkeologiskt_objekt/hägnadssystem)<br>
->[hällmålning](https://github.com/kicki58/kix_working_dir/wiki/arkeologiskt_objekt/hällmålning)<br>
->[härd](https://github.com/kicki58/kix_working_dir/wiki/arkeologiskt_objekt/härd)<br>
->>[långhärd](https://github.com/kicki58/kix_working_dir/wiki/arkeologiskt_objekt/långhärd)<br>
->>[markhärd](https://github.com/kicki58/kix_working_dir/wiki/arkeologiskt_objekt/markhärd)<br>
->>[aernie](https://github.com/kicki58/kix_working_dir/wiki/arkeologiskt_objekt/aernie)<br>
->>[grophärd](https://github.com/kicki58/kix_working_dir/wiki/arkeologiskt_objekt/grophärd)<br>
->>[härdpall](https://github.com/kicki58/kix_working_dir/wiki/arkeologiskt_objekt/härdpall)<br>
->[klumpsten](https://github.com/kicki58/kix_working_dir/wiki/arkeologiskt_objekt/klumpsten)<br>
->[kolningsanläggning](https://github.com/kicki58/kix_working_dir/wiki/arkeologiskt_objekt/kolningsanläggning)<br>
->>[kolningsgrop](https://github.com/kicki58/kix_working_dir/wiki/arkeologiskt_objekt/kolningsgrop)<br>
->>[kolbotten](https://github.com/kicki58/kix_working_dir/wiki/arkeologiskt_objekt/kolbotten)<br>
->>>[liggmila](https://github.com/kicki58/kix_working_dir/wiki/arkeologiskt_objekt/liggmila)<br>
->>>[resmila](https://github.com/kicki58/kix_working_dir/wiki/arkeologiskt_objekt/resmila)<br>
->[kåtatomt](https://github.com/kicki58/kix_working_dir/wiki/arkeologiskt_objekt/kåtatomt)<br>
->>[stalotomt](https://github.com/kicki58/kix_working_dir/wiki/arkeologiskt_objekt/stalotomt)<br>
->[labyrint](https://github.com/kicki58/kix_working_dir/wiki/arkeologiskt_objekt/labyrint)<br>
->[latrin](https://github.com/kicki58/kix_working_dir/wiki/arkeologiskt_objekt/latrin)<br>
->[materialkoncentration](https://github.com/kicki58/kix_working_dir/wiki/arkeologiskt_objekt/materialkoncentration)<br>
->[offerplats](https://github.com/kicki58/kix_working_dir/wiki/arkeologiskt_objekt/offerplats)<br>
->[pinnhål](https://github.com/kicki58/kix_working_dir/wiki/arkeologiskt_objekt/pinnhål)<br>
->[plogspår](https://github.com/kicki58/kix_working_dir/wiki/arkeologiskt_objekt/plogspår)<br>
->[plundringsgrop](https://github.com/kicki58/kix_working_dir/wiki/arkeologiskt_objekt/plundringsgrop)<br>
->[rensad yta](https://github.com/kicki58/kix_working_dir/wiki/arkeologiskt_objekt/rensad_yta)<br>
->[rest sten](https://github.com/kicki58/kix_working_dir/wiki/arkeologiskt_objekt/rest_sten)<br>
->[ristning](https://github.com/kicki58/kix_working_dir/wiki/arkeologiskt_objekt/ristning)<br>
->>[runristning](https://github.com/kicki58/kix_working_dir/wiki/arkeologiskt_objekt/runristning)<br>
->>[hällristning](https://github.com/kicki58/kix_working_dir/wiki/arkeologiskt_objekt/hällristning)<br>
->[ränna](https://github.com/kicki58/kix_working_dir/wiki/arkeologiskt_objekt/ränna)<br>
->>[väggränna](https://github.com/kicki58/kix_working_dir/wiki/arkeologiskt_objekt/väggränna)<br>
->>[gravkantränna](https://github.com/kicki58/kix_working_dir/wiki/arkeologiskt_objekt/gravkantränna)<br>
->[röjningsröse](https://github.com/kicki58/kix_working_dir/wiki/arkeologiskt_objekt/röjningsröse)<br>
->[skålgrop](https://github.com/kicki58/kix_working_dir/wiki/arkeologiskt_objekt/skålgrop)<br>
->[skålgropsyta](https://github.com/kicki58/kix_working_dir/wiki/arkeologiskt_objekt/skålgropsyta)<br>
->[skärvstenshög](https://github.com/kicki58/kix_working_dir/wiki/arkeologiskt_objekt/skärvstenshög)<br>
->[slaggvarp](https://github.com/kicki58/kix_working_dir/wiki/arkeologiskt_objekt/slaggvarp)<br>
->[slagplats](https://github.com/kicki58/kix_working_dir/wiki/arkeologiskt_objekt/slagplats)<br>
->[spis](https://github.com/kicki58/kix_working_dir/wiki/arkeologiskt_objekt/spis)<br>
->[stenbrott](https://github.com/kicki58/kix_working_dir/wiki/arkeologiskt_objekt/stenbrott)<br>
->>[flintbrott](https://github.com/kicki58/kix_working_dir/wiki/arkeologiskt_objekt/flintbrott)<br>
->>[kvartsbrott](https://github.com/kicki58/kix_working_dir/wiki/arkeologiskt_objekt/kvartsbrott)<br>
->[stenkista](https://github.com/kicki58/kix_working_dir/wiki/arkeologiskt_objekt/stenkista)<br>
->[stenlyft](https://github.com/kicki58/kix_working_dir/wiki/arkeologiskt_objekt/stenlyft)<br>
->[stenring](https://github.com/kicki58/kix_working_dir/wiki/arkeologiskt_objekt/stenring)<br>
->[stenröjd yta](https://github.com/kicki58/kix_working_dir/wiki/arkeologiskt_objekt/stenröjd_yta)<br>
->[stolphål](https://github.com/kicki58/kix_working_dir/wiki/arkeologiskt_objekt/stolphål)<br>
->>[dörrstolphål](https://github.com/kicki58/kix_working_dir/wiki/arkeologiskt_objekt/dörrstolphål)<br>
->>[takbärande stolphål](https://github.com/kicki58/kix_working_dir/wiki/arkeologiskt_objekt/takbärande_stolphål)<br>
->>[väggbärande stolphål](https://github.com/kicki58/kix_working_dir/wiki/arkeologiskt_objekt/väggbärande_stolphål)<br>
->>[trell](https://github.com/kicki58/kix_working_dir/wiki/arkeologiskt_objekt/trell)<br>
->[stolpsten](https://github.com/kicki58/kix_working_dir/wiki/arkeologiskt_objekt/stolpsten)<br>
->[störhål](https://github.com/kicki58/kix_working_dir/wiki/arkeologiskt_objekt/störhål)<br>
->[terrassering](https://github.com/kicki58/kix_working_dir/wiki/arkeologiskt_objekt/terrassering)<br>
->[terrasskant](https://github.com/kicki58/kix_working_dir/wiki/arkeologiskt_objekt/terrasskant)<br>
->[tjärframställningsanläggning](https://github.com/kicki58/kix_working_dir/wiki/arkeologiskt_objekt/tjärframställningsanläggning)<br>
->>[tjärdal](https://github.com/kicki58/kix_working_dir/wiki/arkeologiskt_objekt/tjärdal)<br>
->>[tjärgrop](https://github.com/kicki58/kix_working_dir/wiki/arkeologiskt_objekt/tjärgrop)<br>
->>[tjärränna](https://github.com/kicki58/kix_working_dir/wiki/arkeologiskt_objekt/tjärränna)<br>
->[tomt](https://github.com/kicki58/kix_working_dir/wiki/arkeologiskt_objekt/tomt)<br>
->[täkt](https://github.com/kicki58/kix_working_dir/wiki/arkeologiskt_objekt/täkt)<br>
->>[grustäkt](https://github.com/kicki58/kix_working_dir/wiki/arkeologiskt_objekt/grustäkt)<br>
->[ugn](https://github.com/kicki58/kix_working_dir/wiki/arkeologiskt_objekt/ugn)<br>
->>[bakugn](https://github.com/kicki58/kix_working_dir/wiki/arkeologiskt_objekt/bakugn)<br>
->>[kalkugn](https://github.com/kicki58/kix_working_dir/wiki/arkeologiskt_objekt/kalkugn)<br>
->>[keramikugn](https://github.com/kicki58/kix_working_dir/wiki/arkeologiskt_objekt/keramikugn)<br>
->>[blästerugn](https://github.com/kicki58/kix_working_dir/wiki/arkeologiskt_objekt/blästerugn)<br>
->[vallanläggning](https://github.com/kicki58/kix_working_dir/wiki/arkeologiskt_objekt/vallanläggning)<br>
->[åkerhak](https://github.com/kicki58/kix_working_dir/wiki/arkeologiskt_objekt/åkerhak)<br>
->[årderspår](https://github.com/kicki58/kix_working_dir/wiki/arkeologiskt_objekt/årderspår)<br>
->[ässja](https://github.com/kicki58/kix_working_dir/wiki/arkeologiskt_objekt/ässja)<br>
+[arkeologiskt objekt](https://github.com/kicki58/kix_working_dir/wiki/arkeologiskt_objekt)<br>
+&emsp;[aktivitetsyta](https://github.com/kicki58/kix_working_dir/wiki/aktivitetsyta)<br>
+&emsp;[avfallsbinge](https://github.com/kicki58/kix_working_dir/wiki/avfallsbinge)<br>
+&emsp;[avfallshög](https://github.com/kicki58/kix_working_dir/wiki/avfallshög)<br>
+&emsp;&emsp;[kökkenmödding](https://github.com/kicki58/kix_working_dir/wiki/kökkenmödding)<br>
+&emsp;[bengömma](https://github.com/kicki58/kix_working_dir/wiki/bengömma)<br>
+&emsp;[brunn](https://github.com/kicki58/kix_working_dir/wiki/brunn)<br>
+&emsp;[byggnad](https://github.com/kicki58/kix_working_dir/wiki/byggnad)<br>
+&emsp;&emsp;[grophus](https://github.com/kicki58/kix_working_dir/wiki/grophus)<br>
+&emsp;&emsp;[hydda](https://github.com/kicki58/kix_working_dir/wiki/hydda)<br>
+&emsp;&emsp;[stenhus](https://github.com/kicki58/kix_working_dir/wiki/stenhus)<br>
+&emsp;&emsp;[stolpbod](https://github.com/kicki58/kix_working_dir/wiki/stolpbod)<br>
+&emsp;&emsp;[syllgrundshus](https://github.com/kicki58/kix_working_dir/wiki/syllgrundshus)<br>
+&emsp;&emsp;[takbyggnad](https://github.com/kicki58/kix_working_dir/wiki/takbyggnad)<br>
+&emsp;&emsp;[vindskydd](https://github.com/kicki58/kix_working_dir/wiki/vindskydd)<br>
+&emsp;&emsp;[källare](https://github.com/kicki58/kix_working_dir/wiki/källare)<br>
+&emsp;&emsp;&emsp;[jordkällare](https://github.com/kicki58/kix_working_dir/wiki/jordkällare)<br>
+&emsp;&emsp;[stolphus](https://github.com/kicki58/kix_working_dir/wiki/stolphus)<br>
+&emsp;&emsp;&emsp;[enskeppigt stolphus](https://github.com/kicki58/kix_working_dir/wiki/enskeppigt_stolphus)<br>
+&emsp;&emsp;&emsp;[fyrstolphus](https://github.com/kicki58/kix_working_dir/wiki/fyrstolphus)<br>
+&emsp;&emsp;&emsp;[treskeppigt stolphus](https://github.com/kicki58/kix_working_dir/wiki/treskeppigt_stolphus)<br>
+&emsp;&emsp;&emsp;[tvåskeppigt stolphus](https://github.com/kicki58/kix_working_dir/wiki/tvåskeppigt_stolphus)<br>
+&emsp;[dike](https://github.com/kicki58/kix_working_dir/wiki/dike)<br>
+&emsp;&emsp;[dräneringsdike](https://github.com/kicki58/kix_working_dir/wiki/dräneringsdike)<br>
+&emsp;&emsp;[försvarsdike](https://github.com/kicki58/kix_working_dir/wiki/försvarsdike)<br>
+&emsp;&emsp;[gränsdike](https://github.com/kicki58/kix_working_dir/wiki/gränsdike)<br>
+&emsp;[dikessystem](https://github.com/kicki58/kix_working_dir/wiki/dikessystem)<br>
+&emsp;[fossil åker](https://github.com/kicki58/kix_working_dir/wiki/fossil_åker)<br>
+&emsp;&emsp;[bassängformad åker](https://github.com/kicki58/kix_working_dir/wiki/bassängformad_åker)<br>
+&emsp;&emsp;[parcellindelad åker](https://github.com/kicki58/kix_working_dir/wiki/parcellindelad_åker)<br>
+&emsp;[fyndkoncentration](https://github.com/kicki58/kix_working_dir/wiki/fyndkoncentration)<br>
+&emsp;[fångstanläggning](https://github.com/kicki58/kix_working_dir/wiki/fångstanläggning)<br>
+&emsp;&emsp;[fångstgrop](https://github.com/kicki58/kix_working_dir/wiki/fångstgrop)<br>
+&emsp;&emsp;[fångstgropssystem](https://github.com/kicki58/kix_working_dir/wiki/fångstgropssystem)<br>
+&emsp;&emsp;[fångstgård](https://github.com/kicki58/kix_working_dir/wiki/fångstgård)<br>
+&emsp;[färdväg](https://github.com/kicki58/kix_working_dir/wiki/färdväg)<br>
+&emsp;&emsp;[fägata](https://github.com/kicki58/kix_working_dir/wiki/fägata)<br>
+&emsp;&emsp;[gata](https://github.com/kicki58/kix_working_dir/wiki/gata)<br>
+&emsp;[gravläggning](https://github.com/kicki58/kix_working_dir/wiki/gravläggning)<br>
+&emsp;&emsp;[skelettgravläggning](https://github.com/kicki58/kix_working_dir/wiki/skelettgravläggning)<br>
+&emsp;&emsp;&emsp;[bengrop](https://github.com/kicki58/kix_working_dir/wiki/bengrop)<br>
+&emsp;&emsp;&emsp;[inhumation](https://github.com/kicki58/kix_working_dir/wiki/inhumation)<br>
+&emsp;&emsp;[kremationsgravläggning](https://github.com/kicki58/kix_working_dir/wiki/kremationsgravläggning)<br>
+&emsp;&emsp;&emsp;[brandgrop](https://github.com/kicki58/kix_working_dir/wiki/brandgrop)<br>
+&emsp;&emsp;&emsp;[urnegrav](https://github.com/kicki58/kix_working_dir/wiki/urnegrav)<br>
+&emsp;[gravmonument](https://github.com/kicki58/kix_working_dir/wiki/gravmonument)<br>
+&emsp;[grop](https://github.com/kicki58/kix_working_dir/wiki/grop)<br>
+&emsp;&emsp;[kokgrop](https://github.com/kicki58/kix_working_dir/wiki/kokgrop)<br>
+&emsp;&emsp;[urnebrandgrop](https://github.com/kicki58/kix_working_dir/wiki/urnebrandgrop)<br>
+&emsp;&emsp;[avfallsgrop](https://github.com/kicki58/kix_working_dir/wiki/avfallsgrop)<br>
+&emsp;&emsp;[förvaringsgrop](https://github.com/kicki58/kix_working_dir/wiki/förvaringsgrop)<br>
+&emsp;&emsp;[gjutgrop](https://github.com/kicki58/kix_working_dir/wiki/gjutgrop)<br>
+&emsp;&emsp;[täktgrop](https://github.com/kicki58/kix_working_dir/wiki/täktgrop)<br>
+&emsp;&emsp;&emsp;[grustäktsgrop](https://github.com/kicki58/kix_working_dir/wiki/grustäktsgrop)<br>
+&emsp;&emsp;&emsp;[lertäktsgrop](https://github.com/kicki58/kix_working_dir/wiki/lertäktsgrop)<br>
+&emsp;&emsp;[kadavergrop](https://github.com/kicki58/kix_working_dir/wiki/kadavergrop)<br>
+&emsp;&emsp;[urnegrop](https://github.com/kicki58/kix_working_dir/wiki/urnegrop)<br>
+&emsp;[gropsystem](https://github.com/kicki58/kix_working_dir/wiki/gropsystem)<br>
+&emsp;[gruva](https://github.com/kicki58/kix_working_dir/wiki/gruva)<br>
+&emsp;[gränsmärke](https://github.com/kicki58/kix_working_dir/wiki/gränsmärke)<br>
+&emsp;&emsp;[femstenarör](https://github.com/kicki58/kix_working_dir/wiki/femstenarör)<br>
+&emsp;&emsp;[gränsröse](https://github.com/kicki58/kix_working_dir/wiki/gränsröse)<br>
+&emsp;&emsp;[gränssten](https://github.com/kicki58/kix_working_dir/wiki/gränssten)<br>
+&emsp;[gårdsplan](https://github.com/kicki58/kix_working_dir/wiki/gårdsplan)<br>
+&emsp;[hjulspår](https://github.com/kicki58/kix_working_dir/wiki/hjulspår)<br>
+&emsp;[hägnad](https://github.com/kicki58/kix_working_dir/wiki/hägnad)<br>
+&emsp;&emsp;[gärdsgård](https://github.com/kicki58/kix_working_dir/wiki/gärdsgård)<br>
+&emsp;&emsp;[staket](https://github.com/kicki58/kix_working_dir/wiki/staket)<br>
+&emsp;&emsp;[stolprad](https://github.com/kicki58/kix_working_dir/wiki/stolprad)<br>
+&emsp;&emsp;[gropavall](https://github.com/kicki58/kix_working_dir/wiki/gropavall)<br>
+&emsp;[hägnadssystem](https://github.com/kicki58/kix_working_dir/wiki/hägnadssystem)<br>
+&emsp;[hällmålning](https://github.com/kicki58/kix_working_dir/wiki/hällmålning)<br>
+&emsp;[härd](https://github.com/kicki58/kix_working_dir/wiki/härd)<br>
+&emsp;&emsp;[långhärd](https://github.com/kicki58/kix_working_dir/wiki/långhärd)<br>
+&emsp;&emsp;[markhärd](https://github.com/kicki58/kix_working_dir/wiki/markhärd)<br>
+&emsp;&emsp;[aernie](https://github.com/kicki58/kix_working_dir/wiki/aernie)<br>
+&emsp;&emsp;[grophärd](https://github.com/kicki58/kix_working_dir/wiki/grophärd)<br>
+&emsp;&emsp;[härdpall](https://github.com/kicki58/kix_working_dir/wiki/härdpall)<br>
+&emsp;[klumpsten](https://github.com/kicki58/kix_working_dir/wiki/klumpsten)<br>
+&emsp;[kolningsanläggning](https://github.com/kicki58/kix_working_dir/wiki/kolningsanläggning)<br>
+&emsp;&emsp;[kolningsgrop](https://github.com/kicki58/kix_working_dir/wiki/kolningsgrop)<br>
+&emsp;&emsp;[kolbotten](https://github.com/kicki58/kix_working_dir/wiki/kolbotten)<br>
+&emsp;&emsp;&emsp;[liggmila](https://github.com/kicki58/kix_working_dir/wiki/liggmila)<br>
+&emsp;&emsp;&emsp;[resmila](https://github.com/kicki58/kix_working_dir/wiki/resmila)<br>
+&emsp;[kåtatomt](https://github.com/kicki58/kix_working_dir/wiki/kåtatomt)<br>
+&emsp;&emsp;[stalotomt](https://github.com/kicki58/kix_working_dir/wiki/stalotomt)<br>
+&emsp;[labyrint](https://github.com/kicki58/kix_working_dir/wiki/labyrint)<br>
+&emsp;[latrin](https://github.com/kicki58/kix_working_dir/wiki/latrin)<br>
+&emsp;[materialkoncentration](https://github.com/kicki58/kix_working_dir/wiki/materialkoncentration)<br>
+&emsp;[offerplats](https://github.com/kicki58/kix_working_dir/wiki/offerplats)<br>
+&emsp;[pinnhål](https://github.com/kicki58/kix_working_dir/wiki/pinnhål)<br>
+&emsp;[plogspår](https://github.com/kicki58/kix_working_dir/wiki/plogspår)<br>
+&emsp;[plundringsgrop](https://github.com/kicki58/kix_working_dir/wiki/plundringsgrop)<br>
+&emsp;[rensad yta](https://github.com/kicki58/kix_working_dir/wiki/rensad_yta)<br>
+&emsp;[rest sten](https://github.com/kicki58/kix_working_dir/wiki/rest_sten)<br>
+&emsp;[ristning](https://github.com/kicki58/kix_working_dir/wiki/ristning)<br>
+&emsp;&emsp;[runristning](https://github.com/kicki58/kix_working_dir/wiki/runristning)<br>
+&emsp;&emsp;[hällristning](https://github.com/kicki58/kix_working_dir/wiki/hällristning)<br>
+&emsp;[ränna](https://github.com/kicki58/kix_working_dir/wiki/ränna)<br>
+&emsp;&emsp;[väggränna](https://github.com/kicki58/kix_working_dir/wiki/väggränna)<br>
+&emsp;&emsp;[gravkantränna](https://github.com/kicki58/kix_working_dir/wiki/gravkantränna)<br>
+&emsp;[röjningsröse](https://github.com/kicki58/kix_working_dir/wiki/röjningsröse)<br>
+&emsp;[skålgrop](https://github.com/kicki58/kix_working_dir/wiki/skålgrop)<br>
+&emsp;[skålgropsyta](https://github.com/kicki58/kix_working_dir/wiki/skålgropsyta)<br>
+&emsp;[skärvstenshög](https://github.com/kicki58/kix_working_dir/wiki/skärvstenshög)<br>
+&emsp;[slaggvarp](https://github.com/kicki58/kix_working_dir/wiki/slaggvarp)<br>
+&emsp;[slagplats](https://github.com/kicki58/kix_working_dir/wiki/slagplats)<br>
+&emsp;[spis](https://github.com/kicki58/kix_working_dir/wiki/spis)<br>
+&emsp;[stenbrott](https://github.com/kicki58/kix_working_dir/wiki/stenbrott)<br>
+&emsp;&emsp;[flintbrott](https://github.com/kicki58/kix_working_dir/wiki/flintbrott)<br>
+&emsp;&emsp;[kvartsbrott](https://github.com/kicki58/kix_working_dir/wiki/kvartsbrott)<br>
+&emsp;[stenkista](https://github.com/kicki58/kix_working_dir/wiki/stenkista)<br>
+&emsp;[stenlyft](https://github.com/kicki58/kix_working_dir/wiki/stenlyft)<br>
+&emsp;[stenring](https://github.com/kicki58/kix_working_dir/wiki/stenring)<br>
+&emsp;[stenröjd yta](https://github.com/kicki58/kix_working_dir/wiki/stenröjd_yta)<br>
+&emsp;[stolphål](https://github.com/kicki58/kix_working_dir/wiki/stolphål)<br>
+&emsp;&emsp;[dörrstolphål](https://github.com/kicki58/kix_working_dir/wiki/dörrstolphål)<br>
+&emsp;&emsp;[takbärande stolphål](https://github.com/kicki58/kix_working_dir/wiki/takbärande_stolphål)<br>
+&emsp;&emsp;[väggbärande stolphål](https://github.com/kicki58/kix_working_dir/wiki/väggbärande_stolphål)<br>
+&emsp;&emsp;[trell](https://github.com/kicki58/kix_working_dir/wiki/trell)<br>
+&emsp;[stolpsten](https://github.com/kicki58/kix_working_dir/wiki/stolpsten)<br>
+&emsp;[störhål](https://github.com/kicki58/kix_working_dir/wiki/störhål)<br>
+&emsp;[terrassering](https://github.com/kicki58/kix_working_dir/wiki/terrassering)<br>
+&emsp;[terrasskant](https://github.com/kicki58/kix_working_dir/wiki/terrasskant)<br>
+&emsp;[tjärframställningsanläggning](https://github.com/kicki58/kix_working_dir/wiki/tjärframställningsanläggning)<br>
+&emsp;&emsp;[tjärdal](https://github.com/kicki58/kix_working_dir/wiki/tjärdal)<br>
+&emsp;&emsp;[tjärgrop](https://github.com/kicki58/kix_working_dir/wiki/tjärgrop)<br>
+&emsp;&emsp;[tjärränna](https://github.com/kicki58/kix_working_dir/wiki/tjärränna)<br>
+&emsp;[tomt](https://github.com/kicki58/kix_working_dir/wiki/tomt)<br>
+&emsp;[täkt](https://github.com/kicki58/kix_working_dir/wiki/täkt)<br>
+&emsp;&emsp;[grustäkt](https://github.com/kicki58/kix_working_dir/wiki/grustäkt)<br>
+&emsp;[ugn](https://github.com/kicki58/kix_working_dir/wiki/ugn)<br>
+&emsp;&emsp;[bakugn](https://github.com/kicki58/kix_working_dir/wiki/bakugn)<br>
+&emsp;&emsp;[kalkugn](https://github.com/kicki58/kix_working_dir/wiki/kalkugn)<br>
+&emsp;&emsp;[keramikugn](https://github.com/kicki58/kix_working_dir/wiki/keramikugn)<br>
+&emsp;&emsp;[blästerugn](https://github.com/kicki58/kix_working_dir/wiki/blästerugn)<br>
+&emsp;[vallanläggning](https://github.com/kicki58/kix_working_dir/wiki/vallanläggning)<br>
+&emsp;[åkerhak](https://github.com/kicki58/kix_working_dir/wiki/åkerhak)<br>
+&emsp;[årderspår](https://github.com/kicki58/kix_working_dir/wiki/årderspår)<br>
+&emsp;[ässja](https://github.com/kicki58/kix_working_dir/wiki/ässja)<br>
