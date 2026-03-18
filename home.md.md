@@ -1,5 +1,5 @@
-[arkeologiskt objekt]https://github.com/kicki58/kix_working_dir/wiki/(arkeologiskt_objekt/arkeologiskt_objekt.md)<br>
->[aktivitetsyta]https://github.com/kicki58/kix_working_dir/wiki/(arkeologiskt_objekt/aktivitetsyta.md)<br>
+[arkeologiskt objekt](https://github.com/kicki58/kix_working_dir/wiki/arkeologiskt_objekt/arkeologiskt_objekt)<br>
+>[aktivitetsyta](https://github.com/kicki58/kix_working_dir/wiki/arkeologiskt_objekt/aktivitetsyta)<br>
 >[avfallsbinge]https://github.com/kicki58/kix_working_dir/wiki/(arkeologiskt_objekt/avfallsbinge.md)<br>
 >[bengömma]https://github.com/kicki58/kix_working_dir/wiki/(arkeologiskt_objekt/bengömma.md)<br>
 >[brunn]https://github.com/kicki58/kix_working_dir/wiki/(arkeologiskt_objekt/brunn.md)<br>
