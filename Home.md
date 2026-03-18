@@ -1,4 +1,4 @@
-[naturligt objekt](https://github.com/kicki58/kix_working_dir/wiki/naturligt_objekt)<br>
+[naturligt objekt](/naturligt_objekt/naturligt_objekt)<br>
 &emsp;[berg](https://github.com/kicki58/kix_working_dir/wiki/berg)<br>
 &emsp;[block](https://github.com/kicki58/kix_working_dir/wiki/block)<br>
 &emsp;[dödisgrop](https://github.com/kicki58/kix_working_dir/wiki/dödisgrop)<br>
