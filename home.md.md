@@ -1,141 +1,140 @@
-# [arkeologiskt objekt](arkeologiskt_objekt/arkeologiskt objekt.md)<br>
->>[aktivitetsyta](arkeologiskt_objekt/aktivitetsyta.md)<br>
->[avfallsbinge](arkeologiskt_objekt/avfallsbinge.md)<br>
->[bengömma](arkeologiskt_objekt/bengömma.md)<br>
->[brunn](arkeologiskt_objekt/brunn.md)<br>
->[dikessystem](arkeologiskt_objekt/dikessystem.md)<br>
->[fyndkoncentration](arkeologiskt_objekt/fyndkoncentration.md)<br>
->[gravmonument](arkeologiskt_objekt/gravmonument.md)<br>
->[gropsystem](arkeologiskt_objekt/gropsystem.md)<br>
->[gruva](arkeologiskt_objekt/gruva.md)<br>
->[gårdsplan](arkeologiskt_objekt/gårdsplan.md)<br>
->[hjulspår](arkeologiskt_objekt/hjulspår.md)<br>
->[hägnadssystem](arkeologiskt_objekt/hägnadssystem.md)<br>
->[hällmålning](arkeologiskt_objekt/hällmålning.md)<br>
->[klumpsten](arkeologiskt_objekt/klumpsten.md)<br>
->[labyrint](arkeologiskt_objekt/labyrint.md)<br>
->[latrin](arkeologiskt_objekt/latrin.md)<br>
->[materialkoncentration](arkeologiskt_objekt/materialkoncentration.md)<br>
->[offerplats](arkeologiskt_objekt/offerplats.md)<br>
->[pinnhål](arkeologiskt_objekt/pinnhål.md)<br>
->[plogspår](arkeologiskt_objekt/plogspår.md)<br>
->[plundringsgrop](arkeologiskt_objekt/plundringsgrop.md)<br>
->[rensad yta](arkeologiskt_objekt/rensad yta.md)<br>
->[rest sten](arkeologiskt_objekt/rest sten.md)<br>
->[röjningsröse](arkeologiskt_objekt/röjningsröse.md)<br>
->[skålgrop](arkeologiskt_objekt/skålgrop.md)<br>
->[skålgropsyta](arkeologiskt_objekt/skålgropsyta.md)<br>
->[skärvstenshög](arkeologiskt_objekt/skärvstenshög.md)<br>
->[slaggvarp](arkeologiskt_objekt/slaggvarp.md)<br>
->[slagplats](arkeologiskt_objekt/slagplats.md)<br>
->[spis](arkeologiskt_objekt/spis.md)<br>
->[stenkista](arkeologiskt_objekt/stenkista.md)<br>
->[stenlyft](arkeologiskt_objekt/stenlyft.md)<br>
->[stenring](arkeologiskt_objekt/stenring.md)<br>
->[stenröjd yta](arkeologiskt_objekt/stenröjd yta.md)<br>
->[stolpsten](arkeologiskt_objekt/stolpsten.md)<br>
->[störhål](arkeologiskt_objekt/störhål.md)<br>
->[terrassering](arkeologiskt_objekt/terrassering.md)<br>
->[terrasskant](arkeologiskt_objekt/terrasskant.md)<br>
->[tomt](arkeologiskt_objekt/tomt.md)<br>
->[vallanläggning](arkeologiskt_objekt/vallanläggning.md)<br>
->[åkerhak](arkeologiskt_objekt/åkerhak.md)<br>
->[årderspår](arkeologiskt_objekt/årderspår.md)<br>
->[ässja](arkeologiskt_objekt/ässja.md)<br>
->>[avfallshög](arkeologiskt objekt/avfallshög.md)<br>
->>[kökkenmödding](arkeologiskt_objekt/kökkenmödding.md)<br>
->>[byggnad](arkeologiskt objekt/byggnad.md)<br>
->>[grophus](arkeologiskt_objekt/grophus.md)<br>
->>[hydda](arkeologiskt_objekt/hydda.md)<br>
->>[stenhus](arkeologiskt_objekt/stenhus.md)<br>
->>[stolpbod](arkeologiskt_objekt/stolpbod.md)<br>
->>[syllgrundshus](arkeologiskt_objekt/syllgrundshus.md)<br>
->>[takbyggnad](arkeologiskt_objekt/takbyggnad.md)<br>
->>[vindskydd](arkeologiskt_objekt/vindskydd.md)<br>
->>>[källare](arkeologiskt_objekt/källare.md)<br>
->>>[jordkällare](arkeologiskt_objekt/jordkällare.md)<br>
->>>[stolphus](arkeologiskt_objekt/stolphus.md)<br>
->>>[enskeppigt stolphus](arkeologiskt_objekt/enskeppigt stolphus.md)<br>
->>>[fyrstolphus](arkeologiskt_objekt/fyrstolphus.md)<br>
->>>[treskeppigt stolphus](arkeologiskt_objekt/treskeppigt stolphus.md)<br>
->>>[tvåskeppigt stolphus](arkeologiskt_objekt/tvåskeppigt stolphus.md)<br>
->>[dike](arkeologiskt objekt/dike.md)<br>
->>[dräneringsdike](arkeologiskt_objekt/dräneringsdike.md)<br>
->>[försvarsdike](arkeologiskt_objekt/försvarsdike.md)<br>
->>[gränsdike](arkeologiskt_objekt/gränsdike.md)<br>
->>[fossil åker](arkeologiskt objekt/fossil åker.md)<br>
->>[bassängformad åker](arkeologiskt_objekt/bassängformad åker.md)<br>
->>[parcellindelad åker](arkeologiskt_objekt/parcellindelad åker.md)<br>
->>[fångstanläggning](arkeologiskt objekt/fångstanläggning.md)<br>
->>[fångstgrop](arkeologiskt_objekt/fångstgrop.md)<br>
->>[fångstgropssystem](arkeologiskt_objekt/fångstgropssystem.md)<br>
->>[fångstgård](arkeologiskt_objekt/fångstgård.md)<br>
->>[färdväg](arkeologiskt objekt/färdväg.md)<br>
->>[fägata](arkeologiskt_objekt/fägata.md)<br>
->>[gata](arkeologiskt_objekt/gata.md)<br>
->>[gravläggning](arkeologiskt objekt/gravläggning.md)<br>
->>>[skelettgravläggning](arkeologiskt_objekt/skelettgravläggning.md)<br>
->>>[bengrop](arkeologiskt_objekt/bengrop.md)<br>
->>>[inhumation](arkeologiskt_objekt/inhumation.md)<br>
->>>[kremationsgravläggning](arkeologiskt_objekt/kremationsgravläggning.md)<br>
->>>[brandgrop](arkeologiskt_objekt/brandgrop.md)<br>
->>>[urnegrav](arkeologiskt_objekt/urnegrav.md)<br>
->>[grop](arkeologiskt objekt/grop.md)<br>
->>[kokgrop](arkeologiskt_objekt/kokgrop.md)<br>
->>[urnebrandgrop](arkeologiskt_objekt/urnebrandgrop.md)<br>
->>[avfallsgrop](arkeologiskt_objekt/avfallsgrop.md)<br>
->>[förvaringsgrop](arkeologiskt_objekt/förvaringsgrop.md)<br>
->>[gjutgrop](arkeologiskt_objekt/gjutgrop.md)<br>
->>>[täktgrop](arkeologiskt_objekt/täktgrop.md)<br>
->>>[grustäktsgrop](arkeologiskt_objekt/grustäktsgrop.md)<br>
->>>[lertäktsgrop](arkeologiskt_objekt/lertäktsgrop.md)<br>
->>[kadavergrop](arkeologiskt_objekt/kadavergrop.md)<br>
->>[urnegrop](arkeologiskt_objekt/urnegrop.md)<br>
->>[gränsmärke](arkeologiskt objekt/gränsmärke.md)<br>
->>[femstenarör](arkeologiskt_objekt/femstenarör.md)<br>
->>[gränsröse](arkeologiskt_objekt/gränsröse.md)<br>
->>[gränssten](arkeologiskt_objekt/gränssten.md)<br>
->>[hägnad](arkeologiskt objekt/hägnad.md)<br>
->>[gärdsgård](arkeologiskt_objekt/gärdsgård.md)<br>
->>[staket](arkeologiskt_objekt/staket.md)<br>
->>[stolprad](arkeologiskt_objekt/stolprad.md)<br>
->>[gropavall](arkeologiskt_objekt/gropavall.md)<br>
->>[härd](arkeologiskt objekt/härd.md)<br>
->>[långhärd](arkeologiskt_objekt/långhärd.md)<br>
->>[markhärd](arkeologiskt_objekt/markhärd.md)<br>
->>[aernie](arkeologiskt_objekt/aernie.md)<br>
->>[grophärd](arkeologiskt_objekt/grophärd.md)<br>
->>[härdpall](arkeologiskt_objekt/härdpall.md)<br>
->>[kolningsanläggning](arkeologiskt objekt/kolningsanläggning.md)<br>
->>[kolningsgrop](arkeologiskt_objekt/kolningsgrop.md)<br>
->>>[kolbotten](arkeologiskt_objekt/kolbotten.md)<br>
->>>[liggmila](arkeologiskt_objekt/liggmila.md)<br>
->>>[resmila](arkeologiskt_objekt/resmila.md)<br>
->>[kåtatomt](arkeologiskt objekt/kåtatomt.md)<br>
->>[stalotomt](arkeologiskt_objekt/stalotomt.md)<br>
->>[ristning](arkeologiskt objekt/ristning.md)<br>
->>[runristning](arkeologiskt_objekt/runristning.md)<br>
->>[hällristning](arkeologiskt_objekt/hällristning.md)<br>
->>[ränna](arkeologiskt objekt/ränna.md)<br>
->>[väggränna](arkeologiskt_objekt/väggränna.md)<br>
->>[gravkantränna](arkeologiskt_objekt/gravkantränna.md)<br>
->>[stenbrott](arkeologiskt objekt/stenbrott.md)<br>
->>[flintbrott](arkeologiskt_objekt/flintbrott.md)<br>
->>[kvartsbrott](arkeologiskt_objekt/kvartsbrott.md)<br>
->>[stolphål](arkeologiskt objekt/stolphål.md)<br>
->>[dörrstolphål](arkeologiskt_objekt/dörrstolphål.md)<br>
->>[takbärande stolphål](arkeologiskt_objekt/takbärande stolphål.md)<br>
->>[väggbärande stolphål](arkeologiskt_objekt/väggbärande stolphål.md)<br>
->>[trell](arkeologiskt_objekt/trell.md)<br>
->>[tjärframställningsanläggning](arkeologiskt objekt/tjärframställningsanläggning.md)<br>
->>[tjärdal](arkeologiskt_objekt/tjärdal.md)<br>
->>[tjärgrop](arkeologiskt_objekt/tjärgrop.md)<br>
->>[tjärränna](arkeologiskt_objekt/tjärränna.md)<br>
->>[täkt](arkeologiskt objekt/täkt.md)<br>
->>[grustäkt](arkeologiskt_objekt/grustäkt.md)<br>
->>[ugn](arkeologiskt objekt/ugn.md)<br>
->>[bakugn](arkeologiskt_objekt/bakugn.md)<br>
->>[kalkugn](arkeologiskt_objekt/kalkugn.md)<br>
->>[keramikugn](arkeologiskt_objekt/keramikugn.md)<br>
->>[blästerugn](arkeologiskt_objekt/blästerugn.md)<br>
-[Contributionguidelines for this project](docs/CONTRIBUTING.md)
+[arkeologiskt objekt]https://github.com/kicki58/kix_working_dir/wiki/(arkeologiskt_objekt/arkeologiskt_objekt.md)<br>
+>[aktivitetsyta]https://github.com/kicki58/kix_working_dir/wiki/(arkeologiskt_objekt/aktivitetsyta.md)<br>
+>[avfallsbinge]https://github.com/kicki58/kix_working_dir/wiki/(arkeologiskt_objekt/avfallsbinge.md)<br>
+>[bengömma]https://github.com/kicki58/kix_working_dir/wiki/(arkeologiskt_objekt/bengömma.md)<br>
+>[brunn]https://github.com/kicki58/kix_working_dir/wiki/(arkeologiskt_objekt/brunn.md)<br>
+>[dikessystem]https://github.com/kicki58/kix_working_dir/wiki/(arkeologiskt_objekt/dikessystem.md)<br>
+>[fyndkoncentration]https://github.com/kicki58/kix_working_dir/wiki/(arkeologiskt_objekt/fyndkoncentration.md)<br>
+>[gravmonument]https://github.com/kicki58/kix_working_dir/wiki/(arkeologiskt_objekt/gravmonument.md)<br>
+>[gropsystem]https://github.com/kicki58/kix_working_dir/wiki/(arkeologiskt_objekt/gropsystem.md)<br>
+>[gruva]https://github.com/kicki58/kix_working_dir/wiki/(arkeologiskt_objekt/gruva.md)<br>
+>[gårdsplan]https://github.com/kicki58/kix_working_dir/wiki/(arkeologiskt_objekt/gårdsplan.md)<br>
+>[hjulspår]https://github.com/kicki58/kix_working_dir/wiki/(arkeologiskt_objekt/hjulspår.md)<br>
+>[hägnadssystem]https://github.com/kicki58/kix_working_dir/wiki/(arkeologiskt_objekt/hägnadssystem.md)<br>
+>[hällmålning]https://github.com/kicki58/kix_working_dir/wiki/(arkeologiskt_objekt/hällmålning.md)<br>
+>[klumpsten]https://github.com/kicki58/kix_working_dir/wiki/(arkeologiskt_objekt/klumpsten.md)<br>
+>[labyrint]https://github.com/kicki58/kix_working_dir/wiki/(arkeologiskt_objekt/labyrint.md)<br>
+>[latrin]https://github.com/kicki58/kix_working_dir/wiki/(arkeologiskt_objekt/latrin.md)<br>
+>[materialkoncentration]https://github.com/kicki58/kix_working_dir/wiki/(arkeologiskt_objekt/materialkoncentration.md)<br>
+>[offerplats]https://github.com/kicki58/kix_working_dir/wiki/(arkeologiskt_objekt/offerplats.md)<br>
+>[pinnhål]https://github.com/kicki58/kix_working_dir/wiki/(arkeologiskt_objekt/pinnhål.md)<br>
+>[plogspår]https://github.com/kicki58/kix_working_dir/wiki/(arkeologiskt_objekt/plogspår.md)<br>
+>[plundringsgrop]https://github.com/kicki58/kix_working_dir/wiki/(arkeologiskt_objekt/plundringsgrop.md)<br>
+>[rensad yta]https://github.com/kicki58/kix_working_dir/wiki/(arkeologiskt_objekt/rensad_yta.md)<br>
+>[rest sten]https://github.com/kicki58/kix_working_dir/wiki/(arkeologiskt_objekt/rest_sten.md)<br>
+>[röjningsröse]https://github.com/kicki58/kix_working_dir/wiki/(arkeologiskt_objekt/röjningsröse.md)<br>
+>[skålgrop]https://github.com/kicki58/kix_working_dir/wiki/(arkeologiskt_objekt/skålgrop.md)<br>
+>[skålgropsyta]https://github.com/kicki58/kix_working_dir/wiki/(arkeologiskt_objekt/skålgropsyta.md)<br>
+>[skärvstenshög]https://github.com/kicki58/kix_working_dir/wiki/(arkeologiskt_objekt/skärvstenshög.md)<br>
+>[slaggvarp]https://github.com/kicki58/kix_working_dir/wiki/(arkeologiskt_objekt/slaggvarp.md)<br>
+>[slagplats]https://github.com/kicki58/kix_working_dir/wiki/(arkeologiskt_objekt/slagplats.md)<br>
+>[spis]https://github.com/kicki58/kix_working_dir/wiki/(arkeologiskt_objekt/spis.md)<br>
+>[stenkista]https://github.com/kicki58/kix_working_dir/wiki/(arkeologiskt_objekt/stenkista.md)<br>
+>[stenlyft]https://github.com/kicki58/kix_working_dir/wiki/(arkeologiskt_objekt/stenlyft.md)<br>
+>[stenring]https://github.com/kicki58/kix_working_dir/wiki/(arkeologiskt_objekt/stenring.md)<br>
+>[stenröjd yta]https://github.com/kicki58/kix_working_dir/wiki/(arkeologiskt_objekt/stenröjd_yta.md)<br>
+>[stolpsten]https://github.com/kicki58/kix_working_dir/wiki/(arkeologiskt_objekt/stolpsten.md)<br>
+>[störhål]https://github.com/kicki58/kix_working_dir/wiki/(arkeologiskt_objekt/störhål.md)<br>
+>[terrassering]https://github.com/kicki58/kix_working_dir/wiki/(arkeologiskt_objekt/terrassering.md)<br>
+>[terrasskant]https://github.com/kicki58/kix_working_dir/wiki/(arkeologiskt_objekt/terrasskant.md)<br>
+>[tomt]https://github.com/kicki58/kix_working_dir/wiki/(arkeologiskt_objekt/tomt.md)<br>
+>[vallanläggning]https://github.com/kicki58/kix_working_dir/wiki/(arkeologiskt_objekt/vallanläggning.md)<br>
+>[åkerhak]https://github.com/kicki58/kix_working_dir/wiki/(arkeologiskt_objekt/åkerhak.md)<br>
+>[årderspår]https://github.com/kicki58/kix_working_dir/wiki/(arkeologiskt_objekt/årderspår.md)<br>
+>[ässja]https://github.com/kicki58/kix_working_dir/wiki/(arkeologiskt_objekt/ässja.md)<br>
+>>[avfallshög]https://github.com/kicki58/kix_working_dir/wiki/(arkeologiskt_objekt/avfallshög.md)<br>
+>>[kökkenmödding]https://github.com/kicki58/kix_working_dir/wiki/(arkeologiskt_objekt/kökkenmödding.md)<br>
+>>[byggnad]https://github.com/kicki58/kix_working_dir/wiki/(arkeologiskt_objekt/byggnad.md)<br>
+>>[grophus]https://github.com/kicki58/kix_working_dir/wiki/(arkeologiskt_objekt/grophus.md)<br>
+>>[hydda]https://github.com/kicki58/kix_working_dir/wiki/(arkeologiskt_objekt/hydda.md)<br>
+>>[stenhus]https://github.com/kicki58/kix_working_dir/wiki/(arkeologiskt_objekt/stenhus.md)<br>
+>>[stolpbod]https://github.com/kicki58/kix_working_dir/wiki/(arkeologiskt_objekt/stolpbod.md)<br>
+>>[syllgrundshus]https://github.com/kicki58/kix_working_dir/wiki/(arkeologiskt_objekt/syllgrundshus.md)<br>
+>>[takbyggnad]https://github.com/kicki58/kix_working_dir/wiki/(arkeologiskt_objekt/takbyggnad.md)<br>
+>>[vindskydd]https://github.com/kicki58/kix_working_dir/wiki/(arkeologiskt_objekt/vindskydd.md)<br>
+>>>[källare]https://github.com/kicki58/kix_working_dir/wiki/(arkeologiskt_objekt/källare.md)<br>
+>>>[jordkällare]https://github.com/kicki58/kix_working_dir/wiki/(arkeologiskt_objekt/jordkällare.md)<br>
+>>>[stolphus]https://github.com/kicki58/kix_working_dir/wiki/(arkeologiskt_objekt/stolphus.md)<br>
+>>>[enskeppigt stolphus]https://github.com/kicki58/kix_working_dir/wiki/(arkeologiskt_objekt/enskeppigt_stolphus.md)<br>
+>>>[fyrstolphus]https://github.com/kicki58/kix_working_dir/wiki/(arkeologiskt_objekt/fyrstolphus.md)<br>
+>>>[treskeppigt stolphus]https://github.com/kicki58/kix_working_dir/wiki/(arkeologiskt_objekt/treskeppigt_stolphus.md)<br>
+>>>[tvåskeppigt stolphus]https://github.com/kicki58/kix_working_dir/wiki/(arkeologiskt_objekt/tvåskeppigt_stolphus.md)<br>
+>>[dike]https://github.com/kicki58/kix_working_dir/wiki/(arkeologiskt_objekt/dike.md)<br>
+>>[dräneringsdike]https://github.com/kicki58/kix_working_dir/wiki/(arkeologiskt_objekt/dräneringsdike.md)<br>
+>>[försvarsdike]https://github.com/kicki58/kix_working_dir/wiki/(arkeologiskt_objekt/försvarsdike.md)<br>
+>>[gränsdike]https://github.com/kicki58/kix_working_dir/wiki/(arkeologiskt_objekt/gränsdike.md)<br>
+>>[fossil åker]https://github.com/kicki58/kix_working_dir/wiki/(arkeologiskt_objekt/fossil_åker.md)<br>
+>>[bassängformad åker]https://github.com/kicki58/kix_working_dir/wiki/(arkeologiskt_objekt/bassängformad_åker.md)<br>
+>>[parcellindelad åker]https://github.com/kicki58/kix_working_dir/wiki/(arkeologiskt_objekt/parcellindelad_åker.md)<br>
+>>[fångstanläggning]https://github.com/kicki58/kix_working_dir/wiki/(arkeologiskt_objekt/fångstanläggning.md)<br>
+>>[fångstgrop]https://github.com/kicki58/kix_working_dir/wiki/(arkeologiskt_objekt/fångstgrop.md)<br>
+>>[fångstgropssystem]https://github.com/kicki58/kix_working_dir/wiki/(arkeologiskt_objekt/fångstgropssystem.md)<br>
+>>[fångstgård]https://github.com/kicki58/kix_working_dir/wiki/(arkeologiskt_objekt/fångstgård.md)<br>
+>>[färdväg]https://github.com/kicki58/kix_working_dir/wiki/(arkeologiskt_objekt/färdväg.md)<br>
+>>[fägata]https://github.com/kicki58/kix_working_dir/wiki/(arkeologiskt_objekt/fägata.md)<br>
+>>[gata]https://github.com/kicki58/kix_working_dir/wiki/(arkeologiskt_objekt/gata.md)<br>
+>>[gravläggning]https://github.com/kicki58/kix_working_dir/wiki/(arkeologiskt_objekt/gravläggning.md)<br>
+>>>[skelettgravläggning]https://github.com/kicki58/kix_working_dir/wiki/(arkeologiskt_objekt/skelettgravläggning.md)<br>
+>>>[bengrop]https://github.com/kicki58/kix_working_dir/wiki/(arkeologiskt_objekt/bengrop.md)<br>
+>>>[inhumation]https://github.com/kicki58/kix_working_dir/wiki/(arkeologiskt_objekt/inhumation.md)<br>
+>>>[kremationsgravläggning]https://github.com/kicki58/kix_working_dir/wiki/(arkeologiskt_objekt/kremationsgravläggning.md)<br>
+>>>[brandgrop]https://github.com/kicki58/kix_working_dir/wiki/(arkeologiskt_objekt/brandgrop.md)<br>
+>>>[urnegrav]https://github.com/kicki58/kix_working_dir/wiki/(arkeologiskt_objekt/urnegrav.md)<br>
+>>[grop]https://github.com/kicki58/kix_working_dir/wiki/(arkeologiskt_objekt/grop.md)<br>
+>>[kokgrop]https://github.com/kicki58/kix_working_dir/wiki/(arkeologiskt_objekt/kokgrop.md)<br>
+>>[urnebrandgrop]https://github.com/kicki58/kix_working_dir/wiki/(arkeologiskt_objekt/urnebrandgrop.md)<br>
+>>[avfallsgrop]https://github.com/kicki58/kix_working_dir/wiki/(arkeologiskt_objekt/avfallsgrop.md)<br>
+>>[förvaringsgrop]https://github.com/kicki58/kix_working_dir/wiki/(arkeologiskt_objekt/förvaringsgrop.md)<br>
+>>[gjutgrop]https://github.com/kicki58/kix_working_dir/wiki/(arkeologiskt_objekt/gjutgrop.md)<br>
+>>>[täktgrop]https://github.com/kicki58/kix_working_dir/wiki/(arkeologiskt_objekt/täktgrop.md)<br>
+>>>[grustäktsgrop]https://github.com/kicki58/kix_working_dir/wiki/(arkeologiskt_objekt/grustäktsgrop.md)<br>
+>>>[lertäktsgrop]https://github.com/kicki58/kix_working_dir/wiki/(arkeologiskt_objekt/lertäktsgrop.md)<br>
+>>[kadavergrop]https://github.com/kicki58/kix_working_dir/wiki/(arkeologiskt_objekt/kadavergrop.md)<br>
+>>[urnegrop]https://github.com/kicki58/kix_working_dir/wiki/(arkeologiskt_objekt/urnegrop.md)<br>
+>>[gränsmärke]https://github.com/kicki58/kix_working_dir/wiki/(arkeologiskt_objekt/gränsmärke.md)<br>
+>>[femstenarör]https://github.com/kicki58/kix_working_dir/wiki/(arkeologiskt_objekt/femstenarör.md)<br>
+>>[gränsröse]https://github.com/kicki58/kix_working_dir/wiki/(arkeologiskt_objekt/gränsröse.md)<br>
+>>[gränssten]https://github.com/kicki58/kix_working_dir/wiki/(arkeologiskt_objekt/gränssten.md)<br>
+>>[hägnad]https://github.com/kicki58/kix_working_dir/wiki/(arkeologiskt_objekt/hägnad.md)<br>
+>>[gärdsgård]https://github.com/kicki58/kix_working_dir/wiki/(arkeologiskt_objekt/gärdsgård.md)<br>
+>>[staket]https://github.com/kicki58/kix_working_dir/wiki/(arkeologiskt_objekt/staket.md)<br>
+>>[stolprad]https://github.com/kicki58/kix_working_dir/wiki/(arkeologiskt_objekt/stolprad.md)<br>
+>>[gropavall]https://github.com/kicki58/kix_working_dir/wiki/(arkeologiskt_objekt/gropavall.md)<br>
+>>[härd]https://github.com/kicki58/kix_working_dir/wiki/(arkeologiskt_objekt/härd.md)<br>
+>>[långhärd]https://github.com/kicki58/kix_working_dir/wiki/(arkeologiskt_objekt/långhärd.md)<br>
+>>[markhärd]https://github.com/kicki58/kix_working_dir/wiki/(arkeologiskt_objekt/markhärd.md)<br>
+>>[aernie]https://github.com/kicki58/kix_working_dir/wiki/(arkeologiskt_objekt/aernie.md)<br>
+>>[grophärd]https://github.com/kicki58/kix_working_dir/wiki/(arkeologiskt_objekt/grophärd.md)<br>
+>>[härdpall]https://github.com/kicki58/kix_working_dir/wiki/(arkeologiskt_objekt/härdpall.md)<br>
+>>[kolningsanläggning]https://github.com/kicki58/kix_working_dir/wiki/(arkeologiskt_objekt/kolningsanläggning.md)<br>
+>>[kolningsgrop]https://github.com/kicki58/kix_working_dir/wiki/(arkeologiskt_objekt/kolningsgrop.md)<br>
+>>>[kolbotten]https://github.com/kicki58/kix_working_dir/wiki/(arkeologiskt_objekt/kolbotten.md)<br>
+>>>[liggmila]https://github.com/kicki58/kix_working_dir/wiki/(arkeologiskt_objekt/liggmila.md)<br>
+>>>[resmila]https://github.com/kicki58/kix_working_dir/wiki/(arkeologiskt_objekt/resmila.md)<br>
+>>[kåtatomt]https://github.com/kicki58/kix_working_dir/wiki/(arkeologiskt_objekt/kåtatomt.md)<br>
+>>[stalotomt]https://github.com/kicki58/kix_working_dir/wiki/(arkeologiskt_objekt/stalotomt.md)<br>
+>>[ristning]https://github.com/kicki58/kix_working_dir/wiki/(arkeologiskt_objekt/ristning.md)<br>
+>>[runristning]https://github.com/kicki58/kix_working_dir/wiki/(arkeologiskt_objekt/runristning.md)<br>
+>>[hällristning]https://github.com/kicki58/kix_working_dir/wiki/(arkeologiskt_objekt/hällristning.md)<br>
+>>[ränna]https://github.com/kicki58/kix_working_dir/wiki/(arkeologiskt_objekt/ränna.md)<br>
+>>[väggränna]https://github.com/kicki58/kix_working_dir/wiki/(arkeologiskt_objekt/väggränna.md)<br>
+>>[gravkantränna]https://github.com/kicki58/kix_working_dir/wiki/(arkeologiskt_objekt/gravkantränna.md)<br>
+>>[stenbrott]https://github.com/kicki58/kix_working_dir/wiki/(arkeologiskt_objekt/stenbrott.md)<br>
+>>[flintbrott]https://github.com/kicki58/kix_working_dir/wiki/(arkeologiskt_objekt/flintbrott.md)<br>
+>>[kvartsbrott]https://github.com/kicki58/kix_working_dir/wiki/(arkeologiskt_objekt/kvartsbrott.md)<br>
+>>[stolphål]https://github.com/kicki58/kix_working_dir/wiki/(arkeologiskt_objekt/stolphål.md)<br>
+>>[dörrstolphål]https://github.com/kicki58/kix_working_dir/wiki/(arkeologiskt_objekt/dörrstolphål.md)<br>
+>>[takbärande stolphål]https://github.com/kicki58/kix_working_dir/wiki/(arkeologiskt_objekt/takbärande_stolphål.md)<br>
+>>[väggbärande stolphål]https://github.com/kicki58/kix_working_dir/wiki/(arkeologiskt_objekt/väggbärande_stolphål.md)<br>
+>>[trell]https://github.com/kicki58/kix_working_dir/wiki/(arkeologiskt_objekt/trell.md)<br>
+>>[tjärframställningsanläggning]https://github.com/kicki58/kix_working_dir/wiki/(arkeologiskt_objekt/tjärframställningsanläggning.md)<br>
+>>[tjärdal]https://github.com/kicki58/kix_working_dir/wiki/(arkeologiskt_objekt/tjärdal.md)<br>
+>>[tjärgrop]https://github.com/kicki58/kix_working_dir/wiki/(arkeologiskt_objekt/tjärgrop.md)<br>
+>>[tjärränna]https://github.com/kicki58/kix_working_dir/wiki/(arkeologiskt_objekt/tjärränna.md)<br>
+>>[täkt]https://github.com/kicki58/kix_working_dir/wiki/(arkeologiskt_objekt/täkt.md)<br>
+>>[grustäkt]https://github.com/kicki58/kix_working_dir/wiki/(arkeologiskt_objekt/grustäkt.md)<br>
+>>[ugn]https://github.com/kicki58/kix_working_dir/wiki/(arkeologiskt_objekt/ugn.md)<br>
+>>[bakugn]https://github.com/kicki58/kix_working_dir/wiki/(arkeologiskt_objekt/bakugn.md)<br>
+>>[kalkugn]https://github.com/kicki58/kix_working_dir/wiki/(arkeologiskt_objekt/kalkugn.md)<br>
+>>[keramikugn]https://github.com/kicki58/kix_working_dir/wiki/(arkeologiskt_objekt/keramikugn.md)<br>
+>>[blästerugn]https://github.com/kicki58/kix_working_dir/wiki/(arkeologiskt_objekt/blästerugn.md)<br>
