@@ -1,1 +1,22 @@
-Welcome to the kix_working_dir wiki!
+[naturligt objekt](https://github.com/kicki58/kix_working_dir/wiki/naturligt_objekt)<br>
+&emsp;[berg](https://github.com/kicki58/kix_working_dir/wiki/berg)<br>
+&emsp;[block](https://github.com/kicki58/kix_working_dir/wiki/block)<br>
+&emsp;[dödisgrop](https://github.com/kicki58/kix_working_dir/wiki/dödisgrop)<br>
+&emsp;[hålrum](https://github.com/kicki58/kix_working_dir/wiki/hålrum)<br>
+&emsp;[jordmånsrest](https://github.com/kicki58/kix_working_dir/wiki/jordmånsrest)<br>
+&emsp;[krön](https://github.com/kicki58/kix_working_dir/wiki/krön)<br>
+&emsp;[källa](https://github.com/kicki58/kix_working_dir/wiki/källa)<br>
+&emsp;[morän](https://github.com/kicki58/kix_working_dir/wiki/morän)<br>
+&emsp;[rot](https://github.com/kicki58/kix_working_dir/wiki/rot)<br>
+&emsp;[rotvälta](https://github.com/kicki58/kix_working_dir/wiki/rotvälta)<br>
+&emsp;[sankmark](https://github.com/kicki58/kix_working_dir/wiki/sankmark)<br>
+&emsp;[skogsbrandlager](https://github.com/kicki58/kix_working_dir/wiki/skogsbrandlager)<br>
+&emsp;[sluttning](https://github.com/kicki58/kix_working_dir/wiki/sluttning)<br>
+&emsp;[sten](https://github.com/kicki58/kix_working_dir/wiki/sten)<br>
+&emsp;[stenpackning](https://github.com/kicki58/kix_working_dir/wiki/stenpackning)<br>
+&emsp;[stubbe](https://github.com/kicki58/kix_working_dir/wiki/stubbe)<br>
+&emsp;[sänka](https://github.com/kicki58/kix_working_dir/wiki/sänka)<br>
+&emsp;[träd](https://github.com/kicki58/kix_working_dir/wiki/träd)<br>
+&emsp;[vadställe](https://github.com/kicki58/kix_working_dir/wiki/vadställe)<br>
+&emsp;[vattendrag](https://github.com/kicki58/kix_working_dir/wiki/vattendrag)<br>
+&emsp;[vattenhål](https://github.com/kicki58/kix_working_dir/wiki/vattenhål)<br>
