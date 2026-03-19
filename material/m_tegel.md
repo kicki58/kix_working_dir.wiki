@@ -3,12 +3,12 @@
 | Etikett  | Värde |
 | ------------- | ------------- |
 |Alt. Etikett   |   |
-|Broader term |  |
+|Broader term | material |
 |CIDOC-CRM/CRMarchaeo motsvarighet||
 |CloseMatch URI||
 |Definition||
 |ExactMatch URI||
-|Hierarkisk nivå|1
+|Hierarkisk nivå|2
 |Kommentar||
 |Label (en)||
 |Referens||
