@@ -8,15 +8,15 @@
 
 | Etikett  | Värde |
 | ------------- | ------------- |
-|Alt. Etikett   | hackerör  |
-|Broader term | arkeologiskt objekt |
-|CIDOC-CRM/CRMarchaeo motsvarighet||
-|CloseMatch URI||
-|Definition|Röse uppbygt av sten som rensats från åkermark.|
-|ExactMatch URI|http://kulturnav.org/ca8e8985-eb3e-4598-be4a-afcd54577533|
+|skos:altLabel (sv)   | hackerör  |
+|skos:broader | arkeologiskt objekt |
+|CIDOC-CRM/CRMarchaeo||
+|skos:closeMatch||
+|skos:definition|Röse uppbygt av sten som rensats från åkermark.|
+|skos:exactMatch|http://kulturnav.org/ca8e8985-eb3e-4598-be4a-afcd54577533|
 |Hierarkisk nivå|2
-|Kommentar||
-|Label (en)|clearance cairn|
-|Referens||
-|Related concepts||
+|skos:scopeNote||
+|skos:prefLabel (en)|clearance cairn|
+|dct:source||
+|kos:related||
 

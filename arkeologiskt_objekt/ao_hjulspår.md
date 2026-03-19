@@ -8,15 +8,15 @@
 
 | Etikett  | Värde |
 | ------------- | ------------- |
-|Alt. Etikett   |   |
-|Broader term | arkeologiskt objekt |
-|CIDOC-CRM/CRMarchaeo motsvarighet||
-|CloseMatch URI||
-|Definition||
-|ExactMatch URI||
+|skos:altLabel (sv)   |   |
+|skos:broader | arkeologiskt objekt |
+|CIDOC-CRM/CRMarchaeo||
+|skos:closeMatch||
+|skos:definition||
+|skos:exactMatch||
 |Hierarkisk nivå|2
-|Kommentar||
-|Label (en)|wheel tracks|
-|Referens||
-|Related concepts||
+|skos:scopeNote||
+|skos:prefLabel (en)|wheel tracks|
+|dct:source||
+|kos:related||
 

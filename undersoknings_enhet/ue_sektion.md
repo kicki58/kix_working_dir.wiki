@@ -8,15 +8,15 @@
 
 | Etikett  | Värde |
 | ------------- | ------------- |
-|Alt. Etikett   |   |
-|Broader term | undersökningsenhet |
-|CIDOC-CRM/CRMarchaeo motsvarighet||
-|CloseMatch URI||
-|Definition|Genomskärningssektion. Ofta använd för att analysera en arkeologisk anläggning, men kan även användas för att studera naturliga formationer, eller mer oavgränsade massor.|
-|ExactMatch URI||
+|skos:altLabel (sv)   |   |
+|skos:broader | undersökningsenhet |
+|CIDOC-CRM/CRMarchaeo||
+|skos:closeMatch||
+|skos:definition|Genomskärningssektion. Ofta använd för att analysera en arkeologisk anläggning, men kan även användas för att studera naturliga formationer, eller mer oavgränsade massor.|
+|skos:exactMatch||
 |Hierarkisk nivå|2
-|Kommentar||
-|Label (en)|section|
-|Referens|schakt - Uppslagsverk - NE.se|
-|Related concepts||
+|skos:scopeNote||
+|skos:prefLabel (en)|section|
+|dct:source|schakt - Uppslagsverk - NE.se|
+|kos:related||
 

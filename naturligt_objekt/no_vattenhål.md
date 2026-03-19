@@ -8,15 +8,15 @@
 
 | Etikett  | Värde |
 | ------------- | ------------- |
-|Alt. Etikett   | brya  |
-|Broader term | naturligt objekt |
-|CIDOC-CRM/CRMarchaeo motsvarighet||
-|CloseMatch URI||
-|Definition|Fördjupning i marken som innehåller, eller har innehållit, vatten.|
-|ExactMatch URI|http://vocab.getty.edu/page/aat/300387029|
+|skos:altLabel (sv)   | brya  |
+|skos:broader | naturligt objekt |
+|CIDOC-CRM/CRMarchaeo||
+|skos:closeMatch||
+|skos:definition|Fördjupning i marken som innehåller, eller har innehållit, vatten.|
+|skos:exactMatch|http://vocab.getty.edu/page/aat/300387029|
 |Hierarkisk nivå|2
-|Kommentar|Kan vara naturliga, men kan även vara skapadade av människan, eller vara ett resultat av bådadera.|
-|Label (en)||
-|Referens||
-|Related concepts||
+|skos:scopeNote|Kan vara naturliga, men kan även vara skapadade av människan, eller vara ett resultat av bådadera.|
+|skos:prefLabel (en)||
+|dct:source||
+|kos:related||
 

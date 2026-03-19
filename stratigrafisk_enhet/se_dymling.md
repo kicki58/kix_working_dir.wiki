@@ -8,15 +8,15 @@
 
 | Etikett  | Värde |
 | ------------- | ------------- |
-|Alt. Etikett   | tränagel  |
-|Broader term | konstruktion |
-|CIDOC-CRM/CRMarchaeo motsvarighet||
-|CloseMatch URI||
-|Definition||
-|ExactMatch URI||
+|skos:altLabel (sv)   | tränagel  |
+|skos:broader | konstruktion |
+|CIDOC-CRM/CRMarchaeo||
+|skos:closeMatch||
+|skos:definition||
+|skos:exactMatch||
 |Hierarkisk nivå|3
-|Kommentar||
-|Label (en)||
-|Referens||
-|Related concepts||
+|skos:scopeNote||
+|skos:prefLabel (en)||
+|dct:source||
+|kos:related||
 

@@ -8,15 +8,15 @@
 
 | Etikett  | Värde |
 | ------------- | ------------- |
-|Alt. Etikett   |   |
-|Broader term | (arkeologisk rumslig entitet) |
-|CIDOC-CRM/CRMarchaeo motsvarighet||
-|CloseMatch URI||
-|Definition|Objekt som inte är skapat av mänsklig aktivitet, och som inte fyller en funktion i en medveten konstruktion. T.ex. stubbe, sänka, sten.|
-|ExactMatch URI||
+|skos:altLabel (sv)   |   |
+|skos:broader | (arkeologisk rumslig entitet) |
+|CIDOC-CRM/CRMarchaeo||
+|skos:closeMatch||
+|skos:definition|Objekt som inte är skapat av mänsklig aktivitet, och som inte fyller en funktion i en medveten konstruktion. T.ex. stubbe, sänka, sten.|
+|skos:exactMatch||
 |Hierarkisk nivå|1
-|Kommentar||
-|Label (en)||
-|Referens||
-|Related concepts||
+|skos:scopeNote||
+|skos:prefLabel (en)||
+|dct:source||
+|kos:related||
 

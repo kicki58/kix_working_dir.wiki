@@ -8,15 +8,15 @@
 
 | Etikett  | Värde |
 | ------------- | ------------- |
-|Alt. Etikett   |   |
-|Broader term | konstruktion |
-|CIDOC-CRM/CRMarchaeo motsvarighet||
-|CloseMatch URI||
-|Definition||
-|ExactMatch URI|http://vocab.getty.edu/aat/300011700|
+|skos:altLabel (sv)   |   |
+|skos:broader | konstruktion |
+|CIDOC-CRM/CRMarchaeo||
+|skos:closeMatch||
+|skos:definition||
+|skos:exactMatch|http://vocab.getty.edu/aat/300011700|
 |Hierarkisk nivå|3
-|Kommentar||
-|Label (en)||
-|Referens||
-|Related concepts||
+|skos:scopeNote||
+|skos:prefLabel (en)||
+|dct:source||
+|kos:related||
 

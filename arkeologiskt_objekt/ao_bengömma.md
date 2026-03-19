@@ -8,15 +8,15 @@
 
 | Etikett  | Värde |
 | ------------- | ------------- |
-|Alt. Etikett   |   |
-|Broader term | arkeologiskt objekt |
-|CIDOC-CRM/CRMarchaeo motsvarighet||
-|CloseMatch URI||
-|Definition||
-|ExactMatch URI||
+|skos:altLabel (sv)   |   |
+|skos:broader | arkeologiskt objekt |
+|CIDOC-CRM/CRMarchaeo||
+|skos:closeMatch||
+|skos:definition||
+|skos:exactMatch||
 |Hierarkisk nivå|2
-|Kommentar||
-|Label (en)||
-|Referens|https://app.raa.se/open/fornsok/lamningstyp/definition?id=1005|
-|Related concepts||
+|skos:scopeNote||
+|skos:prefLabel (en)||
+|dct:source|https://app.raa.se/open/fornsok/lamningstyp/definition?id=1005|
+|kos:related||
 

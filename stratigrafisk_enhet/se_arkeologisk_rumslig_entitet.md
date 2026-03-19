@@ -8,15 +8,15 @@
 
 | Etikett  | Värde |
 | ------------- | ------------- |
-|Alt. Etikett   |   |
-|Broader term |  |
-|CIDOC-CRM/CRMarchaeo motsvarighet||
-|CloseMatch URI||
-|Definition|Obs. Inte en term utan en skos:collection?|
-|ExactMatch URI||
+|skos:altLabel (sv)   |   |
+|skos:broader |  |
+|CIDOC-CRM/CRMarchaeo||
+|skos:closeMatch||
+|skos:definition|Obs. Inte en term utan en skos:collection?|
+|skos:exactMatch||
 |Hierarkisk nivå|0
-|Kommentar||
-|Label (en)||
-|Referens||
-|Related concepts||
+|skos:scopeNote||
+|skos:prefLabel (en)||
+|dct:source||
+|kos:related||
 

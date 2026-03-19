@@ -8,15 +8,15 @@
 
 | Etikett  | Värde |
 | ------------- | ------------- |
-|Alt. Etikett   |   |
-|Broader term | stolphål |
-|CIDOC-CRM/CRMarchaeo motsvarighet||
-|CloseMatch URI||
-|Definition|Stolpe, vars huvudsakliga funktion varit att bära upp en takkonstruktion. |
-|ExactMatch URI||
+|skos:altLabel (sv)   |   |
+|skos:broader | stolphål |
+|CIDOC-CRM/CRMarchaeo||
+|skos:closeMatch||
+|skos:definition|Stolpe, vars huvudsakliga funktion varit att bära upp en takkonstruktion. |
+|skos:exactMatch||
 |Hierarkisk nivå|3
-|Kommentar|Inom skandinavisk arkeologi förekommer dessa ofta som en rad (mesulakonstruktion), eller två rader (sidsulekonstruktion), i husets mitt.|
-|Label (en)|roof-bearing posthole|
-|Referens||
-|Related concepts||
+|skos:scopeNote|Inom skandinavisk arkeologi förekommer dessa ofta som en rad (mesulakonstruktion), eller två rader (sidsulekonstruktion), i husets mitt.|
+|skos:prefLabel (en)|roof-bearing posthole|
+|dct:source||
+|kos:related||
 

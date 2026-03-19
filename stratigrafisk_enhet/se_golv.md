@@ -8,15 +8,15 @@
 
 | Etikett  | Värde |
 | ------------- | ------------- |
-|Alt. Etikett   |   |
-|Broader term | konstruktion |
-|CIDOC-CRM/CRMarchaeo motsvarighet||
-|CloseMatch URI||
-|Definition|Del av byggnadskonstruktion. Består av två eller flera konstruktionsdelar, dvs. t.ex. två träplankor. Om endast en är bevarad, dokumentera som "planka" istället.|
-|ExactMatch URI||
+|skos:altLabel (sv)   |   |
+|skos:broader | konstruktion |
+|CIDOC-CRM/CRMarchaeo||
+|skos:closeMatch||
+|skos:definition|Del av byggnadskonstruktion. Består av två eller flera konstruktionsdelar, dvs. t.ex. två träplankor. Om endast en är bevarad, dokumentera som "planka" istället.|
+|skos:exactMatch||
 |Hierarkisk nivå|3
-|Kommentar||
-|Label (en)||
-|Referens||
-|Related concepts||
+|skos:scopeNote||
+|skos:prefLabel (en)||
+|dct:source||
+|kos:related||
 

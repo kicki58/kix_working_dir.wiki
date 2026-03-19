@@ -8,15 +8,15 @@
 
 | Etikett  | Värde |
 | ------------- | ------------- |
-|Alt. Etikett   |   |
-|Broader term | stenkammargrav |
-|CIDOC-CRM/CRMarchaeo motsvarighet||
-|CloseMatch URI||
-|Definition||
-|ExactMatch URI||
+|skos:altLabel (sv)   |   |
+|skos:broader | stenkammargrav |
+|CIDOC-CRM/CRMarchaeo||
+|skos:closeMatch||
+|skos:definition||
+|skos:exactMatch||
 |Hierarkisk nivå|5
-|Kommentar||
-|Label (en)||
-|Referens|gånggrift - Uppslagsverk - NE.se|
-|Related concepts||
+|skos:scopeNote||
+|skos:prefLabel (en)||
+|dct:source|gånggrift - Uppslagsverk - NE.se|
+|kos:related||
 

@@ -8,15 +8,15 @@
 
 | Etikett  | Värde |
 | ------------- | ------------- |
-|Alt. Etikett   | grundläggning  |
-|Broader term | konstruktion |
-|CIDOC-CRM/CRMarchaeo motsvarighet||
-|CloseMatch URI||
-|Definition|Fundament till en konstruktion, består vanligen av trä, grus, sten eller block. |
-|ExactMatch URI||
+|skos:altLabel (sv)   | grundläggning  |
+|skos:broader | konstruktion |
+|CIDOC-CRM/CRMarchaeo||
+|skos:closeMatch||
+|skos:definition|Fundament till en konstruktion, består vanligen av trä, grus, sten eller block. |
+|skos:exactMatch||
 |Hierarkisk nivå|3
-|Kommentar||
-|Label (en)||
-|Referens||
-|Related concepts||
+|skos:scopeNote||
+|skos:prefLabel (en)||
+|dct:source||
+|kos:related||
 

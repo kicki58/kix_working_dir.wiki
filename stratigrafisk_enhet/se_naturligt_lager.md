@@ -8,15 +8,15 @@
 
 | Etikett  | Värde |
 | ------------- | ------------- |
-|Alt. Etikett   |   |
-|Broader term | lager |
-|CIDOC-CRM/CRMarchaeo motsvarighet||
-|CloseMatch URI||
-|Definition|Lager format genom naturliga processer, dvs. ej direkt påverkat av mänsklig aktivitet.|
-|ExactMatch URI||
+|skos:altLabel (sv)   |   |
+|skos:broader | lager |
+|CIDOC-CRM/CRMarchaeo||
+|skos:closeMatch||
+|skos:definition|Lager format genom naturliga processer, dvs. ej direkt påverkat av mänsklig aktivitet.|
+|skos:exactMatch||
 |Hierarkisk nivå|3
-|Kommentar||
-|Label (en)||
-|Referens||
-|Related concepts||
+|skos:scopeNote||
+|skos:prefLabel (en)||
+|dct:source||
+|kos:related||
 

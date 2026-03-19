@@ -8,15 +8,15 @@
 
 | Etikett  | Värde |
 | ------------- | ------------- |
-|Alt. Etikett   |   |
-|Broader term | arkeologiskt objekt |
-|CIDOC-CRM/CRMarchaeo motsvarighet||
-|CloseMatch URI||
-|Definition||
-|ExactMatch URI|http://vocab.getty.edu/page/aat/300152327|
+|skos:altLabel (sv)   |   |
+|skos:broader | arkeologiskt objekt |
+|CIDOC-CRM/CRMarchaeo||
+|skos:closeMatch||
+|skos:definition||
+|skos:exactMatch|http://vocab.getty.edu/page/aat/300152327|
 |Hierarkisk nivå|2
-|Kommentar||
-|Label (en)|well|
-|Referens||
-|Related concepts||
+|skos:scopeNote||
+|skos:prefLabel (en)|well|
+|dct:source||
+|kos:related||
 

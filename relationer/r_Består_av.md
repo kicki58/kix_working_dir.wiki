@@ -8,15 +8,15 @@
 
 | Etikett  | Värde |
 | ------------- | ------------- |
-|Alt. Etikett   |   |
-|Broader term | Relation |
-|CIDOC-CRM/CRMarchaeo motsvarighet||
-|CloseMatch URI||
-|Definition||
-|ExactMatch URI||
+|skos:altLabel (sv)   |   |
+|skos:broader | Relation |
+|CIDOC-CRM/CRMarchaeo||
+|skos:closeMatch||
+|skos:definition||
+|skos:exactMatch||
 |Hierarkisk nivå|2
-|Kommentar|P46 / AP21|
-|Label (en)||
-|Referens||
-|Related concepts||
+|skos:scopeNote|P46 / AP21|
+|skos:prefLabel (en)||
+|dct:source||
+|kos:related||
 

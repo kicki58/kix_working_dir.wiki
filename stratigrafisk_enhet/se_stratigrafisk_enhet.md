@@ -8,15 +8,15 @@
 
 | Etikett  | Värde |
 | ------------- | ------------- |
-|Alt. Etikett   |   |
-|Broader term | (arkeologisk rumslig entitet) |
-|CIDOC-CRM/CRMarchaeo motsvarighet||
-|CloseMatch URI||
-|Definition|Den minsta delbara enheten (kontexten) vid arkeologisk dokumentation. |
-|ExactMatch URI||
+|skos:altLabel (sv)   |   |
+|skos:broader | (arkeologisk rumslig entitet) |
+|CIDOC-CRM/CRMarchaeo||
+|skos:closeMatch||
+|skos:definition|Den minsta delbara enheten (kontexten) vid arkeologisk dokumentation. |
+|skos:exactMatch||
 |Hierarkisk nivå|1
-|Kommentar|Delas upp i: lager, nedgrävning, fyllning och konstruktion.|
-|Label (en)||
-|Referens||
-|Related concepts||
+|skos:scopeNote|Delas upp i: lager, nedgrävning, fyllning och konstruktion.|
+|skos:prefLabel (en)||
+|dct:source||
+|kos:related||
 

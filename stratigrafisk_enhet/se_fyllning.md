@@ -8,15 +8,15 @@
 
 | Etikett  | Värde |
 | ------------- | ------------- |
-|Alt. Etikett   |   |
-|Broader term | stratigrafisk enhet |
-|CIDOC-CRM/CRMarchaeo motsvarighet|A2 Stratigraphic Volume unit|
-|CloseMatch URI||
-|Definition|Fyllning utgör en ansamling av material, som alltid hör ihop med en nedgrävning eller en konstruktion. |
-|ExactMatch URI||
+|skos:altLabel (sv)   |   |
+|skos:broader | stratigrafisk enhet |
+|CIDOC-CRM/CRMarchaeo|A2 Stratigraphic Volume unit|
+|skos:closeMatch||
+|skos:definition|Fyllning utgör en ansamling av material, som alltid hör ihop med en nedgrävning eller en konstruktion. |
+|skos:exactMatch||
 |Hierarkisk nivå|2
-|Kommentar||
-|Label (en)|fill|
-|Referens||
-|Related concepts||
+|skos:scopeNote||
+|skos:prefLabel (en)|fill|
+|dct:source||
+|kos:related||
 

@@ -8,15 +8,15 @@
 
 | Etikett  | Värde |
 | ------------- | ------------- |
-|Alt. Etikett   |   |
-|Broader term | (arkeologisk rumslig entitet) |
-|CIDOC-CRM/CRMarchaeo motsvarighet|A1 Excavation Process Unit|
-|CloseMatch URI||
-|Definition|Administrativ enhet som används för att dela in undersökningen i olika områden. Ofta kopplat till metod och tillvägagångssätt , t.ex. schakt, grävenhet.|
-|ExactMatch URI||
+|skos:altLabel (sv)   |   |
+|skos:broader | (arkeologisk rumslig entitet) |
+|CIDOC-CRM/CRMarchaeo|A1 Excavation Process Unit|
+|skos:closeMatch||
+|skos:definition|Administrativ enhet som används för att dela in undersökningen i olika områden. Ofta kopplat till metod och tillvägagångssätt , t.ex. schakt, grävenhet.|
+|skos:exactMatch||
 |Hierarkisk nivå|1
-|Kommentar||
-|Label (en)||
-|Referens||
-|Related concepts||
+|skos:scopeNote||
+|skos:prefLabel (en)||
+|dct:source||
+|kos:related||
 

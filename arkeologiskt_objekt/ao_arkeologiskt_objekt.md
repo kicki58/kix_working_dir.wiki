@@ -8,15 +8,15 @@
 
 | Etikett  | Värde |
 | ------------- | ------------- |
-|Alt. Etikett   | anläggning  |
-|Broader term | (arkeologisk rumslig entitet) |
-|CIDOC-CRM/CRMarchaeo motsvarighet|A5 Archaeological feature/E22 Man-made Object/A8 Stratigraphic unit/ |
-|CloseMatch URI||
-|Definition|En avgränsad lämning som skapats genom mänsklig aktivitet.|
-|ExactMatch URI||
+|skos:altLabel (sv)   | anläggning  |
+|skos:broader | (arkeologisk rumslig entitet) |
+|CIDOC-CRM/CRMarchaeo|A5 Archaeological feature/E22 Man-made Object/A8 Stratigraphic unit/ |
+|skos:closeMatch||
+|skos:definition|En avgränsad lämning som skapats genom mänsklig aktivitet.|
+|skos:exactMatch||
 |Hierarkisk nivå|1
-|Kommentar|Denna term är bred och omfattar enklare anläggningar som stolphål och härdar, men även större objekt som består av flera anläggning så som 'stolphus', 'hålväg' och 'gårdstun'.|
-|Label (en)||
-|Referens||
-|Related concepts||
+|skos:scopeNote|Denna term är bred och omfattar enklare anläggningar som stolphål och härdar, men även större objekt som består av flera anläggning så som 'stolphus', 'hålväg' och 'gårdstun'.|
+|skos:prefLabel (en)||
+|dct:source||
+|kos:related||
 

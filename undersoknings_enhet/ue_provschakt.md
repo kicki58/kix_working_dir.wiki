@@ -8,15 +8,15 @@
 
 | Etikett  | Värde |
 | ------------- | ------------- |
-|Alt. Etikett   |   |
-|Broader term | schakt |
-|CIDOC-CRM/CRMarchaeo motsvarighet||
-|CloseMatch URI||
-|Definition||
-|ExactMatch URI||
+|skos:altLabel (sv)   |   |
+|skos:broader | schakt |
+|CIDOC-CRM/CRMarchaeo||
+|skos:closeMatch||
+|skos:definition||
+|skos:exactMatch||
 |Hierarkisk nivå|3
-|Kommentar||
-|Label (en)|sondage trench|
-|Referens||
-|Related concepts||
+|skos:scopeNote||
+|skos:prefLabel (en)|sondage trench|
+|dct:source||
+|kos:related||
 

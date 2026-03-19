@@ -8,15 +8,15 @@
 
 | Etikett  | Värde |
 | ------------- | ------------- |
-|Alt. Etikett   | störning  |
-|Broader term | undersökningsenhet |
-|CIDOC-CRM/CRMarchaeo motsvarighet|E7 Activity (?)|
-|CloseMatch URI||
-|Definition|Modern aktivitet (efter 1850), som betraktas som mindre intressant i ett kulturhistoriskt perspektiv.|
-|ExactMatch URI||
+|skos:altLabel (sv)   | störning  |
+|skos:broader | undersökningsenhet |
+|CIDOC-CRM/CRMarchaeo|E7 Activity (?)|
+|skos:closeMatch||
+|skos:definition|Modern aktivitet (efter 1850), som betraktas som mindre intressant i ett kulturhistoriskt perspektiv.|
+|skos:exactMatch||
 |Hierarkisk nivå|2
-|Kommentar||
-|Label (en)||
-|Referens||
-|Related concepts||
+|skos:scopeNote||
+|skos:prefLabel (en)||
+|dct:source||
+|kos:related||
 

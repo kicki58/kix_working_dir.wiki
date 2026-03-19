@@ -8,15 +8,15 @@
 
 | Etikett  | Värde |
 | ------------- | ------------- |
-|Alt. Etikett   |   |
-|Broader term | arkeologiskt objekt |
-|CIDOC-CRM/CRMarchaeo motsvarighet||
-|CloseMatch URI||
-|Definition|Grop grävd genom jordlager.|
-|ExactMatch URI|http://purl.org/heritagedata/schemes/eh_tmt2/concepts/70398|
+|skos:altLabel (sv)   |   |
+|skos:broader | arkeologiskt objekt |
+|CIDOC-CRM/CRMarchaeo||
+|skos:closeMatch||
+|skos:definition|Grop grävd genom jordlager.|
+|skos:exactMatch|http://purl.org/heritagedata/schemes/eh_tmt2/concepts/70398|
 |Hierarkisk nivå|2
-|Kommentar||
-|Label (en)|pit|
-|Referens||
-|Related concepts||
+|skos:scopeNote||
+|skos:prefLabel (en)|pit|
+|dct:source||
+|kos:related||
 

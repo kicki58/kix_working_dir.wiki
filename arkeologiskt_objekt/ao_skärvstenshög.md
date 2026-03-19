@@ -8,15 +8,15 @@
 
 | Etikett  | Värde |
 | ------------- | ------------- |
-|Alt. Etikett   |   |
-|Broader term | arkeologiskt objekt |
-|CIDOC-CRM/CRMarchaeo motsvarighet||
-|CloseMatch URI||
-|Definition||
-|ExactMatch URI||
+|skos:altLabel (sv)   |   |
+|skos:broader | arkeologiskt objekt |
+|CIDOC-CRM/CRMarchaeo||
+|skos:closeMatch||
+|skos:definition||
+|skos:exactMatch||
 |Hierarkisk nivå|2
-|Kommentar||
-|Label (en)|mound of fire-cracked stones|
-|Referens||
-|Related concepts||
+|skos:scopeNote||
+|skos:prefLabel (en)|mound of fire-cracked stones|
+|dct:source||
+|kos:related||
 

@@ -8,15 +8,15 @@
 
 | Etikett  | Värde |
 | ------------- | ------------- |
-|Alt. Etikett   |   |
-|Broader term | gravanläggning |
-|CIDOC-CRM/CRMarchaeo motsvarighet||
-|CloseMatch URI||
-|Definition||
-|ExactMatch URI||
+|skos:altLabel (sv)   |   |
+|skos:broader | gravanläggning |
+|CIDOC-CRM/CRMarchaeo||
+|skos:closeMatch||
+|skos:definition||
+|skos:exactMatch||
 |Hierarkisk nivå|3
-|Kommentar||
-|Label (en)|chamber grave|
-|Referens||
-|Related concepts||
+|skos:scopeNote||
+|skos:prefLabel (en)|chamber grave|
+|dct:source||
+|kos:related||
 

@@ -8,15 +8,15 @@
 
 | Etikett  | Värde |
 | ------------- | ------------- |
-|Alt. Etikett   |   |
-|Broader term | stratigrafisk enhet |
-|CIDOC-CRM/CRMarchaeo motsvarighet|A3 Stratigraphic Interface|
-|CloseMatch URI||
-|Definition|En nedgrävning har skapats när material medvetet grävts bort ur marken och skapat en avgränsad fördjupning med en negativ form.|
-|ExactMatch URI||
+|skos:altLabel (sv)   |   |
+|skos:broader | stratigrafisk enhet |
+|CIDOC-CRM/CRMarchaeo|A3 Stratigraphic Interface|
+|skos:closeMatch||
+|skos:definition|En nedgrävning har skapats när material medvetet grävts bort ur marken och skapat en avgränsad fördjupning med en negativ form.|
+|skos:exactMatch||
 |Hierarkisk nivå|2
-|Kommentar||
-|Label (en)|cut|
-|Referens||
-|Related concepts||
+|skos:scopeNote||
+|skos:prefLabel (en)|cut|
+|dct:source||
+|kos:related||
 

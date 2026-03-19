@@ -8,15 +8,15 @@
 
 | Etikett  | Värde |
 | ------------- | ------------- |
-|Alt. Etikett   |   |
-|Broader term | undersökningsenhet |
-|CIDOC-CRM/CRMarchaeo motsvarighet||
-|CloseMatch URI||
-|Definition|Inom arkeologi det område av nedgrävning genom jordlager för att undersöka förekomsten av arkeologiska lämningar. Ett schakt kan ha en rad olika former och djup. |
-|ExactMatch URI||
+|skos:altLabel (sv)   |   |
+|skos:broader | undersökningsenhet |
+|CIDOC-CRM/CRMarchaeo||
+|skos:closeMatch||
+|skos:definition|Inom arkeologi det område av nedgrävning genom jordlager för att undersöka förekomsten av arkeologiska lämningar. Ett schakt kan ha en rad olika former och djup. |
+|skos:exactMatch||
 |Hierarkisk nivå|2
-|Kommentar||
-|Label (en)|trench|
-|Referens|schakt - Uppslagsverk - NE.se|
-|Related concepts||
+|skos:scopeNote||
+|skos:prefLabel (en)|trench|
+|dct:source|schakt - Uppslagsverk - NE.se|
+|kos:related||
 

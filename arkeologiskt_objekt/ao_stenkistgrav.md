@@ -8,15 +8,15 @@
 
 | Etikett  | Värde |
 | ------------- | ------------- |
-|Alt. Etikett   |   |
-|Broader term | gravanläggning |
-|CIDOC-CRM/CRMarchaeo motsvarighet||
-|CloseMatch URI||
-|Definition||
-|ExactMatch URI||
+|skos:altLabel (sv)   |   |
+|skos:broader | gravanläggning |
+|CIDOC-CRM/CRMarchaeo||
+|skos:closeMatch||
+|skos:definition||
+|skos:exactMatch||
 |Hierarkisk nivå|3
-|Kommentar||
-|Label (en)||
-|Referens|https://app.raa.se/open/fornsok/lamningstyp/definition?id=1117|
-|Related concepts||
+|skos:scopeNote||
+|skos:prefLabel (en)||
+|dct:source|https://app.raa.se/open/fornsok/lamningstyp/definition?id=1117|
+|kos:related||
 

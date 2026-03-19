@@ -8,15 +8,15 @@
 
 | Etikett  | Värde |
 | ------------- | ------------- |
-|Alt. Etikett   |   |
-|Broader term | stratigrafisk enhet |
-|CIDOC-CRM/CRMarchaeo motsvarighet||
-|CloseMatch URI||
-|Definition|Deposition av lager. Kan vara ett resultat av mänsklig aktivitet eller naturliga processer.|
-|ExactMatch URI||
+|skos:altLabel (sv)   |   |
+|skos:broader | stratigrafisk enhet |
+|CIDOC-CRM/CRMarchaeo||
+|skos:closeMatch||
+|skos:definition|Deposition av lager. Kan vara ett resultat av mänsklig aktivitet eller naturliga processer.|
+|skos:exactMatch||
 |Hierarkisk nivå|2
-|Kommentar||
-|Label (en)|layer|
-|Referens||
-|Related concepts||
+|skos:scopeNote||
+|skos:prefLabel (en)|layer|
+|dct:source||
+|kos:related||
 

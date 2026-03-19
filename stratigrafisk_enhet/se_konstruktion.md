@@ -8,15 +8,15 @@
 
 | Etikett  | Värde |
 | ------------- | ------------- |
-|Alt. Etikett   |   |
-|Broader term | stratigrafisk enhet |
-|CIDOC-CRM/CRMarchaeo motsvarighet||
-|CloseMatch URI||
-|Definition|En medveted skapad konstruktion, bestående av en eller flera typer av byggnadsmaterial, t.ex. sten, trä, lera, tegel. |
-|ExactMatch URI||
+|skos:altLabel (sv)   |   |
+|skos:broader | stratigrafisk enhet |
+|CIDOC-CRM/CRMarchaeo||
+|skos:closeMatch||
+|skos:definition|En medveted skapad konstruktion, bestående av en eller flera typer av byggnadsmaterial, t.ex. sten, trä, lera, tegel. |
+|skos:exactMatch||
 |Hierarkisk nivå|2
-|Kommentar|Tillsammans med en eller flera andra stratigrafiska enheter kan en konstruktion bilda ett arkeologiskt objekt.|
-|Label (en)|construction|
-|Referens||
-|Related concepts||
+|skos:scopeNote|Tillsammans med en eller flera andra stratigrafiska enheter kan en konstruktion bilda ett arkeologiskt objekt.|
+|skos:prefLabel (en)|construction|
+|dct:source||
+|kos:related||
 

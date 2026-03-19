@@ -8,15 +8,15 @@
 
 | Etikett  | Värde |
 | ------------- | ------------- |
-|Alt. Etikett   |   |
-|Broader term | arkeologiskt objekt |
-|CIDOC-CRM/CRMarchaeo motsvarighet||
-|CloseMatch URI||
-|Definition|En ansamling av material, som t.ex. kol, sotlins, sten, lera. Bedöms sannolikt vara kopplad till mänsklig aktivitet, men är inte av den karaktären att objektet bildar ett eget arkeologiskt eller stratigrafiskt objekt.|
-|ExactMatch URI||
+|skos:altLabel (sv)   |   |
+|skos:broader | arkeologiskt objekt |
+|CIDOC-CRM/CRMarchaeo||
+|skos:closeMatch||
+|skos:definition|En ansamling av material, som t.ex. kol, sotlins, sten, lera. Bedöms sannolikt vara kopplad till mänsklig aktivitet, men är inte av den karaktären att objektet bildar ett eget arkeologiskt eller stratigrafiskt objekt.|
+|skos:exactMatch||
 |Hierarkisk nivå|2
-|Kommentar||
-|Label (en)||
-|Referens||
-|Related concepts||
+|skos:scopeNote||
+|skos:prefLabel (en)||
+|dct:source||
+|kos:related||
 
