@@ -1,8 +1,15 @@
+<<<<<<< Updated upstream
 #### [<-- tillbaka kodlistor](https://github.com/kicki58/kix_working_dir/wiki/Home) 
 
 ***
 
 # arkeologiskt objekt
+=======
+﻿#### [<-- tillbaka kodlistor](https://github.com/kicki58/kix_working_dir/wiki/Home) 
+
+***
+#arkeologiskt objekt<br>
+>>>>>>> Stashed changes
 [arkeologiskt objekt](https://github.com/kicki58/kix_working_dir/wiki/ao_arkeologiskt_objekt)<br>
 &emsp;[aktivitetsyta](https://github.com/kicki58/kix_working_dir/wiki/ao_aktivitetsyta)<br>
 &emsp;[avfallsbinge](https://github.com/kicki58/kix_working_dir/wiki/ao_avfallsbinge)<br>
@@ -145,5 +152,10 @@
 &emsp;[ässja](https://github.com/kicki58/kix_working_dir/wiki/ao_ässja)<br>
 
 ***
+<<<<<<< Updated upstream
 
 #### [<-- tillbaka kodlistor](https://github.com/kicki58/kix_working_dir/wiki/Home) 
+=======
+#### [<-- tillbaka kodlistor](https://github.com/kicki58/kix_working_dir/wiki/Home) 
+
+>>>>>>> Stashed changes
