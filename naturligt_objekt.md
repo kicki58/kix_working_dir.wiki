@@ -1,7 +1,7 @@
 ﻿#### [<-- tillbaka kodlistor](https://github.com/kicki58/kix_working_dir/wiki/Home) 
 
 ***
-#naturligt objekt<br>
+# naturligt objekt<br>
 [naturligt objekt](https://github.com/kicki58/kix_working_dir/wiki/no_naturligt_objekt)<br>
 &emsp;[berg](https://github.com/kicki58/kix_working_dir/wiki/no_berg)<br>
 &emsp;[block](https://github.com/kicki58/kix_working_dir/wiki/no_block)<br>
