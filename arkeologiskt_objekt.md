@@ -1,4 +1,5 @@
-﻿[arkeologiskt objekt](https://github.com/kicki58/kix_working_dir/wiki/ao_arkeologiskt_objekt)<br>
+﻿#arkeologiskt objekt<br>
+[arkeologiskt objekt](https://github.com/kicki58/kix_working_dir/wiki/ao_arkeologiskt_objekt)<br>
 &emsp;[aktivitetsyta](https://github.com/kicki58/kix_working_dir/wiki/ao_aktivitetsyta)<br>
 &emsp;[avfallsbinge](https://github.com/kicki58/kix_working_dir/wiki/ao_avfallsbinge)<br>
 &emsp;[avfallshög](https://github.com/kicki58/kix_working_dir/wiki/ao_avfallshög)<br>
@@ -13,8 +14,22 @@
 &emsp;&emsp;[syllgrundshus](https://github.com/kicki58/kix_working_dir/wiki/ao_syllgrundshus)<br>
 &emsp;&emsp;[takbyggnad](https://github.com/kicki58/kix_working_dir/wiki/ao_takbyggnad)<br>
 &emsp;&emsp;[vindskydd](https://github.com/kicki58/kix_working_dir/wiki/ao_vindskydd)<br>
+
+<details>
+  <summary>&emsp;&emsp;[källare](https://github.com/kicki58/kix_working_dir/wiki/ao_källare)<br></summary>
+<br/>
+<details>
+
+
 &emsp;&emsp;[källare](https://github.com/kicki58/kix_working_dir/wiki/ao_källare)<br>
 &emsp;&emsp;&emsp;[jordkällare](https://github.com/kicki58/kix_working_dir/wiki/ao_jordkällare)<br>
+
+<details>
+  <summary>&emsp;&emsp;[stolphus](https://github.com/kicki58/kix_working_dir/wiki/ao_stolphus)<br></summary>
+<br/>
+<details>
+
+
 &emsp;&emsp;[stolphus](https://github.com/kicki58/kix_working_dir/wiki/ao_stolphus)<br>
 &emsp;&emsp;&emsp;[enskeppigt stolphus](https://github.com/kicki58/kix_working_dir/wiki/ao_enskeppigt_stolphus)<br>
 &emsp;&emsp;&emsp;[fyrstolphus](https://github.com/kicki58/kix_working_dir/wiki/ao_fyrstolphus)<br>
@@ -37,9 +52,23 @@
 &emsp;&emsp;[fägata](https://github.com/kicki58/kix_working_dir/wiki/ao_fägata)<br>
 &emsp;&emsp;[gata](https://github.com/kicki58/kix_working_dir/wiki/ao_gata)<br>
 &emsp;[gravläggning](https://github.com/kicki58/kix_working_dir/wiki/ao_gravläggning)<br>
+
+<details>
+  <summary>&emsp;&emsp;[skelettgravläggning](https://github.com/kicki58/kix_working_dir/wiki/ao_skelettgravläggning)<br></summary>
+<br/>
+<details>
+
+
 &emsp;&emsp;[skelettgravläggning](https://github.com/kicki58/kix_working_dir/wiki/ao_skelettgravläggning)<br>
 &emsp;&emsp;&emsp;[bengrop](https://github.com/kicki58/kix_working_dir/wiki/ao_bengrop)<br>
 &emsp;&emsp;&emsp;[inhumation](https://github.com/kicki58/kix_working_dir/wiki/ao_inhumation)<br>
+
+<details>
+  <summary>&emsp;&emsp;[kremationsgravläggning](https://github.com/kicki58/kix_working_dir/wiki/ao_kremationsgravläggning)<br></summary>
+<br/>
+<details>
+
+
 &emsp;&emsp;[kremationsgravläggning](https://github.com/kicki58/kix_working_dir/wiki/ao_kremationsgravläggning)<br>
 &emsp;&emsp;&emsp;[brandgrop](https://github.com/kicki58/kix_working_dir/wiki/ao_brandgrop)<br>
 &emsp;&emsp;&emsp;[urnegrav](https://github.com/kicki58/kix_working_dir/wiki/ao_urnegrav)<br>
@@ -50,6 +79,13 @@
 &emsp;&emsp;[avfallsgrop](https://github.com/kicki58/kix_working_dir/wiki/ao_avfallsgrop)<br>
 &emsp;&emsp;[förvaringsgrop](https://github.com/kicki58/kix_working_dir/wiki/ao_förvaringsgrop)<br>
 &emsp;&emsp;[gjutgrop](https://github.com/kicki58/kix_working_dir/wiki/ao_gjutgrop)<br>
+
+<details>
+  <summary>&emsp;&emsp;[täktgrop](https://github.com/kicki58/kix_working_dir/wiki/ao_täktgrop)<br></summary>
+<br/>
+<details>
+
+
 &emsp;&emsp;[täktgrop](https://github.com/kicki58/kix_working_dir/wiki/ao_täktgrop)<br>
 &emsp;&emsp;&emsp;[grustäktsgrop](https://github.com/kicki58/kix_working_dir/wiki/ao_grustäktsgrop)<br>
 &emsp;&emsp;&emsp;[lertäktsgrop](https://github.com/kicki58/kix_working_dir/wiki/ao_lertäktsgrop)<br>
@@ -79,6 +115,13 @@
 &emsp;[klumpsten](https://github.com/kicki58/kix_working_dir/wiki/ao_klumpsten)<br>
 &emsp;[kolningsanläggning](https://github.com/kicki58/kix_working_dir/wiki/ao_kolningsanläggning)<br>
 &emsp;&emsp;[kolningsgrop](https://github.com/kicki58/kix_working_dir/wiki/ao_kolningsgrop)<br>
+
+<details>
+  <summary>&emsp;&emsp;[kolbotten](https://github.com/kicki58/kix_working_dir/wiki/ao_kolbotten)<br></summary>
+<br/>
+<details>
+
+
 &emsp;&emsp;[kolbotten](https://github.com/kicki58/kix_working_dir/wiki/ao_kolbotten)<br>
 &emsp;&emsp;&emsp;[liggmila](https://github.com/kicki58/kix_working_dir/wiki/ao_liggmila)<br>
 &emsp;&emsp;&emsp;[resmila](https://github.com/kicki58/kix_working_dir/wiki/ao_resmila)<br>
