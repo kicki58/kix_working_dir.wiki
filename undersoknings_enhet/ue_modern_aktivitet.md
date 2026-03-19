@@ -9,7 +9,7 @@
 | Etikett  | Värde |
 | ------------- | ------------- |
 |Alt. Etikett   | störning  |
-|Broader term | utgrävningsenhet |
+|Broader term | undersökningsenhet |
 |CIDOC-CRM/CRMarchaeo motsvarighet|E7 Activity (?)|
 |CloseMatch URI||
 |Definition|Modern aktivitet (efter 1850), som betraktas som mindre intressant i ett kulturhistoriskt perspektiv.|

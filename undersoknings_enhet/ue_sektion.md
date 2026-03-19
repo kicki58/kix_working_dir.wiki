@@ -9,7 +9,7 @@
 | Etikett  | Värde |
 | ------------- | ------------- |
 |Alt. Etikett   |   |
-|Broader term | utgrävningsenhet |
+|Broader term | undersökningsenhet |
 |CIDOC-CRM/CRMarchaeo motsvarighet||
 |CloseMatch URI||
 |Definition|Genomskärningssektion. Ofta använd för att analysera en arkeologisk anläggning, men kan även användas för att studera naturliga formationer, eller mer oavgränsade massor.|

@@ -9,7 +9,7 @@
 | Etikett  | Värde |
 | ------------- | ------------- |
 |Alt. Etikett   |   |
-|Broader term | utgrävningsenhet |
+|Broader term | undersökningsenhet |
 |CIDOC-CRM/CRMarchaeo motsvarighet||
 |CloseMatch URI||
 |Definition||

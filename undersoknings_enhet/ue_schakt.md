@@ -9,7 +9,7 @@
 | Etikett  | Värde |
 | ------------- | ------------- |
 |Alt. Etikett   |   |
-|Broader term | utgrävningsenhet |
+|Broader term | undersökningsenhet |
 |CIDOC-CRM/CRMarchaeo motsvarighet||
 |CloseMatch URI||
 |Definition|Inom arkeologi det område av nedgrävning genom jordlager för att undersöka förekomsten av arkeologiska lämningar. Ett schakt kan ha en rad olika former och djup. |
