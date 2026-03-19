@@ -1,5 +1,5 @@
 ﻿#### [<-- tillbaka till kodlistor](https://github.com/kicki58/kix_working_dir/wiki//Home)
-#### [<-- tillbaka till kodlista för C:\Github\kix_working_dir.wiki](https://github.com/kicki58/kix_working_dir/wiki/undersoknings_enhet) 
+#### [<-- tillbaka till kodlista för undersoknings_enhet](https://github.com/kicki58/kix_working_dir/wiki/undersoknings_enhet) 
 
 
 ***
